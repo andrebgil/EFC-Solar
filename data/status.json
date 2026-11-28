@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T13:57:57+00:00",
+ "updated": "2026-11-28T22:42:23+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -15,9 +15,9 @@
   },
   {
    "name": "ts.gov.mz",
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "err": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+   "err": null
   },
   {
    "name": "Mozambique Tenders",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 264,
+   "n": 217,
    "err": null
   }
  ]
