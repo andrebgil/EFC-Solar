@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:00:31+00:00",
+ "updated": "2026-11-30T16:41:01+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -52,7 +52,7 @@
   {
    "name": "BidDetail",
    "ok": true,
-   "n": 1,
+   "n": 2,
    "err": null
   },
   {
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 200,
+   "n": 256,
    "err": null
   }
  ]
