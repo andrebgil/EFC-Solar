@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:33:08+00:00",
+ "updated": "2026-12-02T08:34:51+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -52,7 +52,7 @@
   {
    "name": "BidDetail",
    "ok": true,
-   "n": 2,
+   "n": 1,
    "err": null
   },
   {
@@ -118,14 +118,14 @@
   {
    "name": "MIREME",
    "ok": true,
-   "n": 1,
+   "n": 0,
    "err": null
   },
   {
    "name": "FUNAE",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "err": null
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "EDM",
@@ -160,13 +160,13 @@
   {
    "name": "Banco Mundial (API)",
    "ok": true,
-   "n": 3,
+   "n": 2,
    "err": null
   },
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 277,
+   "n": 262,
    "err": null
   }
  ]
