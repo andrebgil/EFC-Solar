@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:10:45+00:00",
+ "updated": "2026-12-04T09:07:50+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -22,7 +22,7 @@
   {
    "name": "Mozambique Tenders",
    "ok": true,
-   "n": 1,
+   "n": 0,
    "err": null
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "TendersInfo",
    "ok": true,
-   "n": 2,
+   "n": 1,
    "err": null
   },
   {
@@ -165,9 +165,9 @@
   },
   {
    "name": "Pesquisas Google (47 consultas)",
-   "ok": true,
-   "n": 249,
-   "err": null
+   "ok": false,
+   "n": 201,
+   "err": "1 consulta(s) falharam"
   }
  ]
 }
