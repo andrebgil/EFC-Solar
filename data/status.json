@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:06:54+00:00",
+ "updated": "2026-12-07T16:44:24+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -52,7 +52,7 @@
   {
    "name": "BidDetail",
    "ok": true,
-   "n": 2,
+   "n": 1,
    "err": null
   },
   {
@@ -135,9 +135,9 @@
   },
   {
    "name": "UFSA",
-   "ok": true,
-   "n": 60,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "URLError: <urlopen error timed out>"
   },
   {
    "name": "CEDSIF",
@@ -160,13 +160,13 @@
   {
    "name": "Banco Mundial (API)",
    "ok": true,
-   "n": 2,
+   "n": 4,
    "err": null
   },
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 273,
+   "n": 276,
    "err": null
   }
  ]
