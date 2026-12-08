@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:44:24+00:00",
+ "updated": "2026-12-08T05:34:25+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -40,7 +40,7 @@
   {
    "name": "TendersInfo",
    "ok": true,
-   "n": 1,
+   "n": 2,
    "err": null
   },
   {
@@ -135,15 +135,15 @@
   },
   {
    "name": "UFSA",
-   "ok": false,
-   "n": 0,
-   "err": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "n": 60,
+   "err": null
   },
   {
    "name": "CEDSIF",
-   "ok": true,
-   "n": 2,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "name": "FNDS",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 276,
+   "n": 274,
    "err": null
   }
  ]
