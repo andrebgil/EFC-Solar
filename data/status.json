@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:30:09+00:00",
+ "updated": "2026-12-13T19:47:03+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -15,9 +15,9 @@
   },
   {
    "name": "ts.gov.mz",
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "err": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+   "err": null
   },
   {
    "name": "Mozambique Tenders",
@@ -160,13 +160,13 @@
   {
    "name": "Banco Mundial (API)",
    "ok": true,
-   "n": 1,
+   "n": 2,
    "err": null
   },
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 310,
+   "n": 301,
    "err": null
   }
  ]
