@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:47:03+00:00",
+ "updated": "2026-12-14T22:06:25+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -160,13 +160,13 @@
   {
    "name": "Banco Mundial (API)",
    "ok": true,
-   "n": 2,
+   "n": 5,
    "err": null
   },
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 301,
+   "n": 306,
    "err": null
   }
  ]

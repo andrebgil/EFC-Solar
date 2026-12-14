@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-13T19:47:03+00:00",
+ "updated": "2026-12-14T22:06:25+00:00",
  "items": [
+  {
+   "title": "VER DETALHES",
+   "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=05A000141/CL/0012/2026",
+   "source": "UFSA",
+   "date": null,
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Renewable energy generation. Lot 1: Majuro (Design, Supply & Install of 4.0 MWH grid-connected solar PV with 6/0 MWH BESS/inverters, controls SCADA).\nLot 2 Ebeye (Design, Supply & Installation of grid-connected solar PV with 5 MWH BESS/inverters, control",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486923",
+   "source": "Banco Mundial (API)",
+   "date": "13-Dec-202",
+   "rel": 1,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Engineering Supervision/Owner's Engineer for the Majuro and Ebeye Solar PV BESS works",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486626",
+   "source": "Banco Mundial (API)",
+   "date": "13-Dec-202",
+   "rel": 1,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Procurement of Remaining Construction of Solar Powered Pipe Scheme Projects at Yangi Kala Village, Khanaqa District of Jawzjan and Dara Jowz and Khairabad villages in Gurzwan District of Faryab Province.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487170",
+   "source": "Banco Mundial (API)",
+   "date": "13-Dec-202",
+   "rel": 1,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Governo capacita técnicos para primeiros concursos centralizados",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc21oNEo5U0wwTmVWM3JxVlJja1JIRXhXeUFrSGVQUzhONjltaXBzU2V5RG1JUTBrXzZIZkFpdWxHdmZUVTM0OFZzNWRwNnFuNFFGVndnRmp4Qy1iYUxvUzJXMG11c1JmbHdUdWJoWkVGOUNWZTlzVV84MWJCRWswLWF6eDhyYTN5RXBXV0JQNjdNTkl3aGppSG1jWTE?oc=5",
+   "source": "aimnews.org",
+   "date": "2026-12-14",
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Central de Aquisições do Estado Lança Primeiros Concursos em 2027",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGRkOVZqSFVCT19tZ2ZlUEVlTzdRT3V6dE1DMm5RSGZVNmtPUWVFM3hfYVZkdUhJdlRtRU9IOEdBdjdrNVpiLW1wTDdIQzVzTVpySHNNUVpvWUg2SlRNNENzN2F4UnRsRUxvVW81RENPQmZqSWFMLUg4RUsyWjZfVlp1UW5vdlFPcEUzdHdodk5uUnFJMzNmaThqQkhIbTZVY0FMQmNaX2NwMnpGYkdwNkU4aDlPQ2lGZ2RwdU0zMEtPTUZxQXlPUw?oc=5",
+   "source": "Diario Economico",
+   "date": "2026-12-14",
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Governo contratou Vitol sem concurso e alterou acordo três vezes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlJNUlNheVNJZzlqVHZJeEd1cThFN1NpMkZEUUhuTkpZM0lsd1RKMU91MGhXWlMwREtXeXhhQnBkLWg1SnlnQ0JnTnEwem5FcmdrS3p5VWZnLVJ0dkJOYmhMeGxFbjFXRGlKdUE2clRRVjBlNm1xSVpXNlk1ZXZFQkFreURCS0gxQWx2MXE4bVRuR0ZFalFWamFwRU5Gdw?oc=5",
+   "source": "Jornal NGANI",
+   "date": "2026-12-14",
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso TJ SP 2026: editais publicados com 132 vagas e salários de até R$ 9,8 mil",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PMTFtTGVPTmFvVUd3VGd0dWlydUxDR1drZkp5aS1xTEIwbHBYdWczU1NVNlBaSVhWNFIzRnFTS01FM1c1cU0yVzNKNUprUTVQSlFfNDNSVldqZ0ZjcVpEQ28xRDIyVHVqRmQ5TkFYR3FEUVV0bkV2VU9EdE8?oc=5",
+   "source": "Quero Bolsa",
+   "date": "2026-10-19",
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Veja os processos seletivos e concursos públicos disponíveis no Cariri; salários chegam a R$ 14 mil",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWTRrM01pV0JTZS1uNno2SlFjMHFIUWdoaHJMOExLWUhhMVByNGRxc3BkYmtjUFRhNGR4S2hEc3N1bUZmOVAwTzJrVVVvTWVXTVRzYWg1MlJHV2NJcktYb1FLRGU1anpFZnhyVi1VUlhNWWdsM1JKLWkzc1ZJSUVxYXV0d2Q0Zw?oc=5",
+   "source": "Portal Miséria",
+   "date": "2026-12-14",
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso IFFluminense tem editais publicados para 131 vagas",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80Ym4tak4ycHB0X2dObzZRUFU4Q0dENXRPQTZrWWZ5M0c3M3lfcUN4X2hhSGlScUNvQ0NtQU1zNmJMMnMtTWs1d09tQ2hhenUzTldNZDY3M0pUSks0SEc2aFpDREw0N2dFZFVpLW5HRG5wTTRwSTRLYmU4MU1EZkE?oc=5",
+   "source": "Qconcursos Folha Dirigida",
+   "date": "2026-12-14",
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "IDENTIFICADAS: Vítimas fatais de acidente na BR-364 vieram à capital fazer concurso",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXloNEJ6T3lIa3hxanV0MXFPTlRjV3V5U094NVdTZ0wzOU55ellGZ1kxbnVHeGJMSjdTdWltR0sxXzlmdGZjQXpKN0FleTktRDhUTzRJdi0yWUNObHFWMnVpbG5GRlJpdTAxRXNwYncwMmdjUld6dGFaLW1HUDAzazBOWU5yWVE1LVdBSkZ5UmhlNXRvSXRadFFiWHFwbkxQRnZneDVLSnVPVWt5YklhVU0wU3ZBU0pjY19ELUYtZXR4VEt1ZnUxVDVBSjFhdUJIUGtIbWtpSQ?oc=5",
+   "source": "Rondoniaovivo.com",
+   "date": "2026-12-14",
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Ufersa prepara maior concurso público da história com 190 vagas",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWlaVFoyUkNLc2c1RTFHa3gxM2NsR3VpT0lzcUVmc0J5NGFWX3cyUm1xMEY1SllnVXQzazVYcWZwdTJtMS1Oek9yTXdySk5tU2kzcFZjTlQ4SGFMTWlOV1ZvWDBmQldhMm00dVN5LWdRODI2TW1rVnZzb1NVV25odEY4aHhERER3ZmlJcUpuMzl4Und6bTVJ?oc=5",
+   "source": "O Potiguar",
+   "date": "2026-12-13",
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Extremoz divulga classificação de bancas para concurso com 474 vagas previstas na Educação",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZFhtSzVqd2lpOHJNT09kMmF2eXk1bkJPMmVHQ1Z2MFUyR18zRzcxbHh4Qjl5NlBYYlBWb25NSXg5TVl0VFgwcUlSS25iQWpCbU9ybVNGM2tISDZ4S0NiaTZvYXdKR3ZIU3gzRFFFeGgyUElHd2ZlNENuNnhJcjFlb25mck0xUTNYOV9fd1ZJVXNGcGdwRTdZbGUyWXBROTV2T1Uzc2dhXzJpWm1lTW9nR0RpQWp2OHJ1RUtqRHhIejQ5RlZXUEtEY2RtaWl2Zw?oc=5",
+   "source": "Portal N10",
+   "date": "2026-11-12",
+   "rel": 0,
+   "first_seen": "2026-12-14T22:06:25+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
   {
    "title": "Recrutement d'un consultant pour une Assistance technique à l’Agence burkinabè de l’électrification rurale (ABER) en vue du déploiement des Mini réseaux verts (MRV).",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487139",
@@ -8,7 +125,7 @@
    "date": "12-Dec-202",
    "rel": 1,
    "first_seen": "2026-12-13T19:47:03+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Travaux d’installation et de mise en service de systèmes de production électrique par technologie solaire photovoltaïque au niveau des CSB/ SDSP/ DRSP, répartis en douze (12) lots",
@@ -17,7 +134,7 @@
    "date": "12-Dec-202",
    "rel": 1,
    "first_seen": "2026-12-13T19:47:03+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Governo do Acre lança edital de concurso da Polícia Civil com 139 vagas",
@@ -26,7 +143,7 @@
    "date": "2026-11-06",
    "rel": 0,
    "first_seen": "2026-12-13T19:47:03+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Governo Do Tocantins Convoca Mais 400 Candidatos Aprovados No Concurso Da Educacao",
@@ -35,7 +152,7 @@
    "date": "2026-12-01",
    "rel": 0,
    "first_seen": "2026-12-13T19:47:03+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Polícia Civil do Acre 2026: SAIU O EDITAL! 139 Vagas e Salários de até R$ 19,5 MIL!",
@@ -44,7 +161,43 @@
    "date": "2026-11-10",
    "rel": 0,
    "first_seen": "2026-12-13T19:47:03+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Chapecó abre concurso público com salário de até R$ 25,6 mil",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXZBU2c5dmVYLUNyZl81c2JlNVdWNFFLTlN0UXBqb213dEJQMkZQcWZzTDVWZWx0UlhpRFU5UkdUckJ1d0szWE50U1lZZE9yVUZCMzhvLTltM2RVUi01eHBpVVNhWFVYbmV3RWRWcWk4QlJhR1BOOWdDeW1Id1ZjUDlvQ1RVcG5oZHNScmMtNmNRRjh0?oc=5",
+   "source": "Portal Minutta",
+   "date": "2026-11-26",
+   "rel": 0,
+   "first_seen": "2026-12-12T20:30:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso Bela Voz é transferido para a Estação Cultura",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVFNHaUJ6R09kWENNRWNXNVVscGlCdWpSdDVoMWZURTQzcHFfbUNaVUlHOGFkelA2dzZ4di01QXJUZ0d1MF9OMTZscVhFdjlqTG4tODNBOE9PLV9Fd1RSeG9HUzMzZGZnTzltS3Rpc3hHcVlpbFVSRUFoTDBaWXlPMXhlWF9fOTdMZDMyZ2F5clYxalIwWERSSGRB?oc=5",
+   "source": "Batatais 24h",
+   "date": "2026-12-12",
+   "rel": 0,
+   "first_seen": "2026-12-12T20:30:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Prefeitura de Lucas do Rio Verde abre concurso público com salários de até R$ 22,6 mil",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzlYbmNEZEc5bWpTTlBjRGxPRk1PRmlRc2xKalRtT2NMZlk3VFhDM3lkV2JSS2ZudWpMa2VvRUcwVDlzRlZLWDlMbE9aSF9Vck5JYmZnend2b24zQTFPOHV2NTF5TFcwcWUtRE53bURFeUdJWXZtajFZUjB5RVVPa0J3Zllsak9aSGhlaFh6d0xaalhYVlJTQmpYeDBZZzNuaVhMTmFQeldKQnda?oc=5",
+   "source": "sounews.com.br",
+   "date": "2026-12-12",
+   "rel": 0,
+   "first_seen": "2026-12-12T20:30:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Câmara de Maxaranguape abre concurso com seis vagas efetivas e salários de até R$ 2.800",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX09BSF8yT2FTbVZNVkxtOWJfd0k2ZTNURzJ1aGNka0lkM21FR1VfVnp6LVktWFdhTlU4VVBlckcyWHFudi1Qenl4aDBoeWdBMjBMMm9YbVphb3d3VDE0eTNZWGRveTFwYk53R3RhejZsOXhncklFMmxJUV85TkhnOElnQXJwUFpDWkVFaVVyZUYzaVE3dUhCcHVxQmY2bXZiRXFTNG5DbHlBa2JsQlNaVnZOWHVRaXhmVDlYOWRRVU85dlFxbmpjdA?oc=5",
+   "source": "Portal N10",
+   "date": "2026-11-26",
+   "rel": 0,
+   "first_seen": "2026-12-12T20:30:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "VER DETALHES",
@@ -56,46 +209,10 @@
    "last_seen": "2026-12-13T19:47:03+00:00"
   },
   {
-   "title": "Chapecó abre concurso público com salário de até R$ 25,6 mil",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXZBU2c5dmVYLUNyZl81c2JlNVdWNFFLTlN0UXBqb213dEJQMkZQcWZzTDVWZWx0UlhpRFU5UkdUckJ1d0szWE50U1lZZE9yVUZCMzhvLTltM2RVUi01eHBpVVNhWFVYbmV3RWRWcWk4QlJhR1BOOWdDeW1Id1ZjUDlvQ1RVcG5oZHNScmMtNmNRRjh0?oc=5",
-   "source": "Portal Minutta",
-   "date": "2026-11-26",
-   "rel": 0,
-   "first_seen": "2026-12-12T20:30:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso Bela Voz é transferido para a Estação Cultura",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVFNHaUJ6R09kWENNRWNXNVVscGlCdWpSdDVoMWZURTQzcHFfbUNaVUlHOGFkelA2dzZ4di01QXJUZ0d1MF9OMTZscVhFdjlqTG4tODNBOE9PLV9Fd1RSeG9HUzMzZGZnTzltS3Rpc3hHcVlpbFVSRUFoTDBaWXlPMXhlWF9fOTdMZDMyZ2F5clYxalIwWERSSGRB?oc=5",
-   "source": "Batatais 24h",
-   "date": "2026-12-13",
-   "rel": 0,
-   "first_seen": "2026-12-12T20:30:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
    "title": "Aprovados no concurso do Idema cobram ampliação do quadro efetivo",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2QtRUNCNFZYaXBEQ0ZkYUZObXRkbEJqV2QzYVk3TEVGNmZYTWNUZHhsTEctSXI2LW51NE1FY1NxVTh6bzhHU0lVZnZuaEowNzhJQjBDVGtNX2VPei05Qmszd0hfVkk5X2JGZDU2a29CTjNERmFqR293YkZyMlBtdnhFRUFsUkVnbjVPeXVKU0l0ZFhHWF9Rekc1OEQyeEt4eGhjc2ROeHdrSzF3bTR6NV9sNHgwZnM?oc=5",
    "source": "Portal N10",
    "date": "2026-12-11",
-   "rel": 0,
-   "first_seen": "2026-12-12T20:30:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Prefeitura de Lucas do Rio Verde abre concurso público com salários de até R$ 22,6 mil",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzlYbmNEZEc5bWpTTlBjRGxPRk1PRmlRc2xKalRtT2NMZlk3VFhDM3lkV2JSS2ZudWpMa2VvRUcwVDlzRlZLWDlMbE9aSF9Vck5JYmZnend2b24zQTFPOHV2NTF5TFcwcWUtRE53bURFeUdJWXZtajFZUjB5RVVPa0J3Zllsak9aSGhlaFh6d0xaalhYVlJTQmpYeDBZZzNuaVhMTmFQeldKQnda?oc=5",
-   "source": "sounews.com.br",
-   "date": "2026-12-12",
-   "rel": 0,
-   "first_seen": "2026-12-12T20:30:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Câmara de Maxaranguape abre concurso com seis vagas efetivas e salários de até R$ 2.800",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX09BSF8yT2FTbVZNVkxtOWJfd0k2ZTNURzJ1aGNka0lkM21FR1VfVnp6LVktWFdhTlU4VVBlckcyWHFudi1Qenl4aDBoeWdBMjBMMm9YbVphb3d3VDE0eTNZWGRveTFwYk53R3RhejZsOXhncklFMmxJUV85TkhnOElnQXJwUFpDWkVFaVVyZUYzaVE3dUhCcHVxQmY2bXZiRXFTNG5DbHlBa2JsQlNaVnZOWHVRaXhmVDlYOWRRVU85dlFxbmpjdA?oc=5",
-   "source": "Portal N10",
-   "date": "2026-11-26",
    "rel": 0,
    "first_seen": "2026-12-12T20:30:09+00:00",
    "last_seen": "2026-12-13T19:47:03+00:00"
@@ -143,7 +260,124 @@
    "date": "2026-12-11",
    "rel": 0,
    "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "BRAGANÇA: CONCURSO PARA A REQUALIFICAÇÃO DAS MINAS DO PORTELO",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNamZ1UEtIdnd3Z1FZZHMxdFZMWUFvU2ROT3N0c0E1U2NkUjRpWTNidjd0T1JhYURVeU5sMm14XzdlV3BNdmtxWmpRZi1Fc2R2SldIYXNRTkVDV2dLZ21qalYydmxMUVlPOWpndGROWHdMcXNRSFFJTUJkbVBKSk5LWnBFVlFNUQ?oc=5",
+   "source": "RÁDIO REGIONAL | PORTUGAL",
+   "date": "2026-12-11",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso PC GO: novo edital é planejado com previsão de mil vagas",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3ViUW5WX0drM2JIenRORmhnUXpVUklSUlQ2RS1XRnozX2xxVF9ZTnJVbllMM2djc05rOFBSVVlYOFJMNGR2S3VpTGdJbmp1RlZZeHJNSGlEY1hmRmxWTG5FNnZJS1BpT3RtV0p5MDY0VFpPa2pWNTQtcEg5alpfcEpxVzZXQWJLRG11b3VUVklPUkc1RVFONjZDTQ?oc=5",
+   "source": "Qconcursos Folha Dirigida",
+   "date": "2026-12-11",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso ABDI: entenda as etapas e datas de prova!",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SMldxTmpJMzloNm5tYnE1RXJ3dmx6VjVnRkdoUHRXTzR1bjNlc1lwRWoyX0pGOVVDeGg2aTZuTkpTS2lNSUxsbXZzdG9Bdkx6Qy1LNG1DcHpFT3NOajhIUEl5VDBIZjlnTVlxYnk1MEdGSzFkVlE?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-11-24",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso Petrobras 2027: Cesgranrio é a banca!",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oRHJwVTBmRmxBMDVJUG03bFdSb29OWUlNUndaTTR6bl9Fd1BpUmVtZTR1SUtGWkF3UkdHWkVSNnQ3ZFY5RTNGMjQ3dVZSaUZ4U1VSZmloem1VbmtyZU5mWHd6ZFAxX1AwZVBYcmFsanFUb1VYWGx6OA?oc=5",
+   "source": "Nova Concursos",
+   "date": "2026-12-08",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Evandro fala sobre novos concursos na Prefeitura e previsão de convocação de aprovados do Iplanfor",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMXY4VVJoLTZkY2VZbjhGd2Vyd21IcE1KZ3dERTFNZzIyb1RPcTVYUWxCVnRRbFozTVVrLUI3bHduVkxHTGxVT2xaVDNHZUp0eXh2cmlLLTYwUFRudDFBamwyd1FtNWJPVWNiNHc2NlBkWWktNWt2MF9hN2RfaE9YbUhXWVJoNk5ienMzOThxZUFMQUx0Qlo4QzlNMDBLanNUYllYUTVfamI1VndzbzJrZzRUMkI2VGFBeE9BZ1hTWk5MSTI1Z185a2R5bGZYR0s1cGd5M0VqWE5OY2xtczRSWmF0Q1o3c3RSeFA0NzlXWklXaUpRdmc?oc=5",
+   "source": "Diário do Nordeste",
+   "date": "2026-12-11",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "UFS abre inscrições de concurso para professor com salário de R$ 26,3 mil",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3JKcFlwWlMzbGhSLXVERDhOM3I3bk5kQ2tremJTMTFYeG9nTEhxalhKV2g2T0JhejR3VHc1bUJpVTlBSkc0T1hXejgzenl5T05XMjc0bVd0dnMtRmp4eWRHcGExYXAzajFUWmxjZTEwNEVxRlU5SzFIekxBcnhxUDRrbmxZTDhMWlN3UHZGU2lhV1VLbWdfcXRXVWIyNGNqVnI3NnVuTUtlZWlxUHN6cTluYw?oc=5",
+   "source": "O que é notícia em Sergipe",
+   "date": "2026-11-23",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "UFRN e Ufersa recebem 400 novos cargos do MEC e preveem concursos públicos",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1F6c0kyVXdSVEdaNE1ORWdVVlRmV2ZzU1BkLU1jWG1IZ01ENGdqRlVxZFNTMW5kZzV2QXNrVDc0b1JBUTc1Q0FQS3lUNGdua0hGU0UydldmbEM5UnlXOXRwU2haOUJRYzdNWUcxUTN4UHhUb2NBRmEwbVBPMjVOR2JUZHNNZ08xSnhSQkhOeWkybUJWclJSNExXM0o?oc=5",
+   "source": "O POTI",
+   "date": "2026-12-11",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "UFRN e Ufersa recebem 400 novos cargos e projetam concursos no RN",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbThmM2liQ3NKeVVzTFFnVGZTdUhWc0k0blpLZlgtT3NmeFpHbEEtNmo1VGFFcWRUMXFEUXhYakVQbFNWV3NGT1Voem9oZ3RaWEgyNnctVmJwTmY0U3F3QXhOdVUxRTVWblJGUGo3VmRyLUNlSkw4ZnBBS1hFbExWMEtYOXdxTXV30gGIAUFVX3lxTE9tOGYzaWJDc0p5VXNMUWdUZlN1SFZzSTRuWktmWC1Pc2Z4WkdsQS02ajVUYUVxZFQxcURReFhqRVBsU1ZXc0ZPVWh6b2hndFpYSDI2dy1WYnBOZjRTcXdBeE51VTFFNVZuUkZQajdWZHItQ2VKTDhmcEFLWEVsTFYwS1g5d3FNdXc?oc=5",
+   "source": "Ponta Negra News",
+   "date": "2026-12-11",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "UFRN e Ufersa recebem 400 novos cargos do MEC e preparam concursos públicos",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTnUzZTlQSHJZZHRUcGtGNzJ0Mk5lTU1BMXMwbmZGMFYyUUxxUGVfUDdwNkRzc2V1b3htSGdRWlY4S2doTGlPWjV0OXlfN2F5UjJ1cm9kVzBtTF9mVkROQTlsa0VpNEJ6Uk5nTmtINGZQVWN5NXBDejlUWjNGV3hBampzWU5LNnZFSnJ0dHZ0ejgyalo3bUVIRkZYcHE0d1l1VjB2dF90TVp3QQ?oc=5",
+   "source": "Blog do Robson Pires",
+   "date": "2026-12-11",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concursos UFRN e Ufersa: MEC destina 395 cargos para a UFRN e Ufersa; remunerações iniciais chegam a R$ 13,7 mil.",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVhJNEZmWXB1TWpMaEZUck5kNWkyOE00cW1lMDc0S3VUZElGSF85NjdtVWdXTzF3cURwdXQycVlZa2xYcktHSUVBWV82ckIyNGJza3Q4SlZjTC1Kd0Z1RUc5MG1Ca0lTV204Vy10VUd6WDZLRW5Fa3l6eFRIWTc1bEtILTRzY3AxQzFlMTNtY3Y1MjJJcnhCdGZXZ1pJWl9rVXFBY0JpLVFDRGpxV2IzZ2Z6OU1lQ1R3OU42bkhtTGVtVE1DdUw4aUpIRHdoZkh4d2c?oc=5",
+   "source": "Concursos RN",
+   "date": "2026-12-10",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso Extremoz - RN: Instituto Seleção pode ser a organizadora do edital com 230 vagas para a Educação.",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM01IclhYNG1wWG1DWlpWS2d0SVVpVVNPTlhIdHVBMmxuVGlOelZERzVzWkZZV0FBYVc0QmlXWGFSUlNQMHRUSGJYVklCQ2FiZEwzVkllWGNoSTZodC00Q29XSVo2bjdhRkZpcHFyMFpianJNVVdxMThOZldacXBCeGJlS3V5TTVod040SlhHQzE1ZER0ZVh2bFJWZnBkTnM2UFd1Yl9DTkFnSERwZk9iY29XX3FOa0x5ci11NWhiTUJ3MkNmdVRsUnF3?oc=5",
+   "source": "Concursos RN",
+   "date": "2026-11-12",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Prefeitura de Baía da Traição – PB divulga concurso público com 117 vagas.",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakpUMnNqNUlvWEsyZkdJUVFiTzhJMG5TRFU4YTBjUXJBQzlmdE9lc25fNXR6ekoySHpiLXJBUkFubkhFdUdVclIySFgzajdyNnZocTNWYjh4bGU0N25OdEF0d1EySWhOa1k3eUQ0T29VWHg4RDZ3OHhMazhoZDZYSjYxSC1JNTdOM0pzSXdFcS1aRVpXYlc5bW45UVhidlpo?oc=5",
+   "source": "Concursos RN",
+   "date": "2026-11-10",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Câmara de Pendências RN inicia processo de contratação da banca para realizar concurso público.",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFZqb0Q0elQ3d3ZNd1ZsWDJkUm1ueEFFeXV5aWJPS256RVBCOEFSUWJRdjFZNF9fT28yMUhFdkp2SFlXdkQwZ2YxQ182SmR6eXVNbFRnUHFCR0dkRUt0VjdDaEU3RVI4b3VrbGVjUnJ1Z3ViU0ZRZ3FTMmtsV19PaEtiN2FuUTBvWXN4cjN4TGRqN2w4MWw1akxmOUk0cUx1OU5VRFhxVy1EQm1WeU1SNXVyV0x4LVpseEIyZ1NpQQ?oc=5",
+   "source": "Concursos RN",
+   "date": "2026-10-22",
+   "rel": 0,
+   "first_seen": "2026-12-11T21:47:08+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso para requalificação das antigas minas do Portelo está na fase final",
@@ -155,127 +389,10 @@
    "last_seen": "2026-12-13T19:47:03+00:00"
   },
   {
-   "title": "BRAGANÇA: CONCURSO PARA A REQUALIFICAÇÃO DAS MINAS DO PORTELO",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNamZ1UEtIdnd3Z1FZZHMxdFZMWUFvU2ROT3N0c0E1U2NkUjRpWTNidjd0T1JhYURVeU5sMm14XzdlV3BNdmtxWmpRZi1Fc2R2SldIYXNRTkVDV2dLZ21qalYydmxMUVlPOWpndGROWHdMcXNRSFFJTUJkbVBKSk5LWnBFVlFNUQ?oc=5",
-   "source": "RÁDIO REGIONAL | PORTUGAL",
-   "date": "2026-12-11",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso PC GO: novo edital é planejado com previsão de mil vagas",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3ViUW5WX0drM2JIenRORmhnUXpVUklSUlQ2RS1XRnozX2xxVF9ZTnJVbllMM2djc05rOFBSVVlYOFJMNGR2S3VpTGdJbmp1RlZZeHJNSGlEY1hmRmxWTG5FNnZJS1BpT3RtV0p5MDY0VFpPa2pWNTQtcEg5alpfcEpxVzZXQWJLRG11b3VUVklPUkc1RVFONjZDTQ?oc=5",
-   "source": "Qconcursos Folha Dirigida",
-   "date": "2026-12-11",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso ABDI: entenda as etapas e datas de prova!",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SMldxTmpJMzloNm5tYnE1RXJ3dmx6VjVnRkdoUHRXTzR1bjNlc1lwRWoyX0pGOVVDeGg2aTZuTkpTS2lNSUxsbXZzdG9Bdkx6Qy1LNG1DcHpFT3NOajhIUEl5VDBIZjlnTVlxYnk1MEdGSzFkVlE?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-11-24",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso Petrobras 2027: Cesgranrio é a banca!",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oRHJwVTBmRmxBMDVJUG03bFdSb29OWUlNUndaTTR6bl9Fd1BpUmVtZTR1SUtGWkF3UkdHWkVSNnQ3ZFY5RTNGMjQ3dVZSaUZ4U1VSZmloem1VbmtyZU5mWHd6ZFAxX1AwZVBYcmFsanFUb1VYWGx6OA?oc=5",
-   "source": "Nova Concursos",
-   "date": "2026-12-08",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Evandro fala sobre novos concursos na Prefeitura e previsão de convocação de aprovados do Iplanfor",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMXY4VVJoLTZkY2VZbjhGd2Vyd21IcE1KZ3dERTFNZzIyb1RPcTVYUWxCVnRRbFozTVVrLUI3bHduVkxHTGxVT2xaVDNHZUp0eXh2cmlLLTYwUFRudDFBamwyd1FtNWJPVWNiNHc2NlBkWWktNWt2MF9hN2RfaE9YbUhXWVJoNk5ienMzOThxZUFMQUx0Qlo4QzlNMDBLanNUYllYUTVfamI1VndzbzJrZzRUMkI2VGFBeE9BZ1hTWk5MSTI1Z185a2R5bGZYR0s1cGd5M0VqWE5OY2xtczRSWmF0Q1o3c3RSeFA0NzlXWklXaUpRdmc?oc=5",
-   "source": "Diário do Nordeste",
-   "date": "2026-12-11",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "UFS abre inscrições de concurso para professor com salário de R$ 26,3 mil",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3JKcFlwWlMzbGhSLXVERDhOM3I3bk5kQ2tremJTMTFYeG9nTEhxalhKV2g2T0JhejR3VHc1bUJpVTlBSkc0T1hXejgzenl5T05XMjc0bVd0dnMtRmp4eWRHcGExYXAzajFUWmxjZTEwNEVxRlU5SzFIekxBcnhxUDRrbmxZTDhMWlN3UHZGU2lhV1VLbWdfcXRXVWIyNGNqVnI3NnVuTUtlZWlxUHN6cTluYw?oc=5",
-   "source": "O que é notícia em Sergipe",
-   "date": "2026-11-23",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "UFRN e Ufersa recebem 400 novos cargos do MEC e preveem concursos públicos",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1F6c0kyVXdSVEdaNE1ORWdVVlRmV2ZzU1BkLU1jWG1IZ01ENGdqRlVxZFNTMW5kZzV2QXNrVDc0b1JBUTc1Q0FQS3lUNGdua0hGU0UydldmbEM5UnlXOXRwU2haOUJRYzdNWUcxUTN4UHhUb2NBRmEwbVBPMjVOR2JUZHNNZ08xSnhSQkhOeWkybUJWclJSNExXM0o?oc=5",
-   "source": "O POTI",
-   "date": "2026-12-11",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "UFRN e Ufersa recebem 400 novos cargos e projetam concursos no RN",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbThmM2liQ3NKeVVzTFFnVGZTdUhWc0k0blpLZlgtT3NmeFpHbEEtNmo1VGFFcWRUMXFEUXhYakVQbFNWV3NGT1Voem9oZ3RaWEgyNnctVmJwTmY0U3F3QXhOdVUxRTVWblJGUGo3VmRyLUNlSkw4ZnBBS1hFbExWMEtYOXdxTXV30gGIAUFVX3lxTE9tOGYzaWJDc0p5VXNMUWdUZlN1SFZzSTRuWktmWC1Pc2Z4WkdsQS02ajVUYUVxZFQxcURReFhqRVBsU1ZXc0ZPVWh6b2hndFpYSDI2dy1WYnBOZjRTcXdBeE51VTFFNVZuUkZQajdWZHItQ2VKTDhmcEFLWEVsTFYwS1g5d3FNdXc?oc=5",
-   "source": "Ponta Negra News",
-   "date": "2026-12-11",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
    "title": "Ufersa prepara maior concurso público da história com 190 vagas",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnFCVms2OHB0eXNtOVYxSjIydDliaHk4OWZyZGpFTXl5TlhYTkdCZURlQ0pqaHduLW9vMEhmZERucW9pVENkWEFhVW92UUpONXR2UEFCZzF4RTRFM3FGdzBVUzU0ZlZoYkpVMThYeGVnTVhjZkZ0SEQwalB0c0otUWhBaWx2V0RtRDlTb185SWdyTXc?oc=5",
    "source": "Saulo Vale",
    "date": "2026-12-11",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "UFRN e Ufersa recebem 400 novos cargos do MEC e preparam concursos públicos",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTnUzZTlQSHJZZHRUcGtGNzJ0Mk5lTU1BMXMwbmZGMFYyUUxxUGVfUDdwNkRzc2V1b3htSGdRWlY4S2doTGlPWjV0OXlfN2F5UjJ1cm9kVzBtTF9mVkROQTlsa0VpNEJ6Uk5nTmtINGZQVWN5NXBDejlUWjNGV3hBampzWU5LNnZFSnJ0dHZ0ejgyalo3bUVIRkZYcHE0d1l1VjB2dF90TVp3QQ?oc=5",
-   "source": "Blog do Robson Pires",
-   "date": "2026-12-11",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concursos UFRN e Ufersa: MEC destina 395 cargos para a UFRN e Ufersa; remunerações iniciais chegam a R$ 13,7 mil.",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVhJNEZmWXB1TWpMaEZUck5kNWkyOE00cW1lMDc0S3VUZElGSF85NjdtVWdXTzF3cURwdXQycVlZa2xYcktHSUVBWV82ckIyNGJza3Q4SlZjTC1Kd0Z1RUc5MG1Ca0lTV204Vy10VUd6WDZLRW5Fa3l6eFRIWTc1bEtILTRzY3AxQzFlMTNtY3Y1MjJJcnhCdGZXZ1pJWl9rVXFBY0JpLVFDRGpxV2IzZ2Z6OU1lQ1R3OU42bkhtTGVtVE1DdUw4aUpIRHdoZkh4d2c?oc=5",
-   "source": "Concursos RN",
-   "date": "2026-12-10",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso Extremoz - RN: Instituto Seleção pode ser a organizadora do edital com 230 vagas para a Educação.",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM01IclhYNG1wWG1DWlpWS2d0SVVpVVNPTlhIdHVBMmxuVGlOelZERzVzWkZZV0FBYVc0QmlXWGFSUlNQMHRUSGJYVklCQ2FiZEwzVkllWGNoSTZodC00Q29XSVo2bjdhRkZpcHFyMFpianJNVVdxMThOZldacXBCeGJlS3V5TTVod040SlhHQzE1ZER0ZVh2bFJWZnBkTnM2UFd1Yl9DTkFnSERwZk9iY29XX3FOa0x5ci11NWhiTUJ3MkNmdVRsUnF3?oc=5",
-   "source": "Concursos RN",
-   "date": "2026-11-12",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Prefeitura de Baía da Traição – PB divulga concurso público com 117 vagas.",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakpUMnNqNUlvWEsyZkdJUVFiTzhJMG5TRFU4YTBjUXJBQzlmdE9lc25fNXR6ekoySHpiLXJBUkFubkhFdUdVclIySFgzajdyNnZocTNWYjh4bGU0N25OdEF0d1EySWhOa1k3eUQ0T29VWHg4RDZ3OHhMazhoZDZYSjYxSC1JNTdOM0pzSXdFcS1aRVpXYlc5bW45UVhidlpo?oc=5",
-   "source": "Concursos RN",
-   "date": "2026-11-10",
-   "rel": 0,
-   "first_seen": "2026-12-11T21:47:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Câmara de Pendências RN inicia processo de contratação da banca para realizar concurso público.",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFZqb0Q0elQ3d3ZNd1ZsWDJkUm1ueEFFeXV5aWJPS256RVBCOEFSUWJRdjFZNF9fT28yMUhFdkp2SFlXdkQwZ2YxQ182SmR6eXVNbFRnUHFCR0dkRUt0VjdDaEU3RVI4b3VrbGVjUnJ1Z3ViU0ZRZ3FTMmtsV19PaEtiN2FuUTBvWXN4cjN4TGRqN2w4MWw1akxmOUk0cUx1OU5VRFhxVy1EQm1WeU1SNXVyV0x4LVpseEIyZ1NpQQ?oc=5",
-   "source": "Concursos RN",
-   "date": "2026-10-22",
    "rel": 0,
    "first_seen": "2026-12-11T21:47:08+00:00",
    "last_seen": "2026-12-13T19:47:03+00:00"
@@ -359,7 +476,7 @@
    "date": "2026-12-10",
    "rel": 0,
    "first_seen": "2026-12-10T20:40:19+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso GCM Fortaleza CE: comissão formada; edital em 2027!",
@@ -368,7 +485,7 @@
    "date": "2026-12-08",
    "rel": 0,
    "first_seen": "2026-12-10T20:40:19+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Ufersa terá 190 novos cargos e prepara concurso para 2027",
@@ -377,7 +494,7 @@
    "date": "2026-12-10",
    "rel": 0,
    "first_seen": "2026-12-10T20:40:19+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Ufersa recebe autorização para 190 novos cargos e prevê concurso público em 2027",
@@ -386,7 +503,7 @@
    "date": "2026-12-10",
    "rel": 0,
    "first_seen": "2026-12-10T20:40:19+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "UFRN e UFERSA recebem 400 cargos; veja salários e o que falta para os concursos",
@@ -395,7 +512,7 @@
    "date": "2026-12-10",
    "rel": 0,
    "first_seen": "2026-12-10T20:40:19+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Lotomania paga R$ 131 mil por zero acertos no concurso 3006",
@@ -458,7 +575,7 @@
    "date": "2026-12-09",
    "rel": 0,
    "first_seen": "2026-12-09T18:44:25+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Guarda de Goiânia GO: prefeito projeta edital em janeiro",
@@ -467,7 +584,7 @@
    "date": "2026-12-07",
    "rel": 0,
    "first_seen": "2026-12-09T18:44:25+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso SEE SP: 5 motivos para fazer o concurso!",
@@ -476,7 +593,7 @@
    "date": "2026-12-09",
    "rel": 0,
    "first_seen": "2026-12-09T18:44:25+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Joabe Lira destaca concurso público, nova sede e projetos de lei ao fazer balanço de gestão na Câmara de Rio Branco",
@@ -530,7 +647,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Chapo exige integridade na Central de Aquisições",
@@ -539,7 +656,7 @@
    "date": "2026-12-07",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso PM SP 2026: 2 mil vagas e salário de R$ 5,4 mil; veja requisitos e como estudar • Notícias e Atualizações",
@@ -548,7 +665,7 @@
    "date": "2026-12-02",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso PC-AL: Gabarito sai hoje, 8; veja próximas fases",
@@ -557,25 +674,7 @@
    "date": "2026-12-08",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Abertas inscrições de concurso público para docentes do Magistério Superior na UFSM",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWVIRl9ucmlWN3FHLXJTTjZ4UGlUZmVUMU9GdWRRazFGMFN4ZEEyRkpXeXNXbWtlSmlrVWEzdlMyM1phbW5QQl81VlhTekluQWl5U3FTRmlOUk82Q3V6c2NYZk9hSHJkNVA1dUpmRW96c3BCbTU0a2N1RDgyUWFhLU5BcUFza09EUlRybEE4UDZDc0gwNDJySXJGZjRYSm1xM0R0dkZ2VGkzZHNFSndDWDI4YkfSAboBQVVfeXFMTWd3SldSTEJDZjBGQk5selR4VUNEQ2dldnRGTmgzTkV3c2UtaVh2TXFjMzBNcXplZTZWSkwtZUNsbEpQVU92NTczczFfemxBVkd3R1g0ZkdETEtOVlNyeF81YXpXalB0MzNDczlsRGEyVy1WZmFBaWRMWmJnOHp0bWRsM19zbWNjdkxsbXN4bjBLTjlMWTVtM3BWaGhGZEhDNEhxQk1CNzJrb2hXV0xnVG56RmZrQjVrdzln?oc=5",
-   "source": "UFSM",
-   "date": "2026-11-03",
-   "rel": 0,
-   "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "UFS abre concurso público para professor com salário de R$ 26,3 mil",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlZtTGZKTHZqZGNJN1VvYld6b3lBTjcyUkpaT1BtV2xaVFk4YTlubTRNLWJLX1VBMXVFb1B3bVhfUVdFXzJoeTNra3Y1T0xvUy1HS1R5MlZ1RzJ6a1lpNGliOXBfQjdyRnNPTGhDaWdjbmJyQ3VSRmM2anBOOHJlR2hXalBCYllLd0pQa2dzQTFxSWFvUEpMN2pTd1VaZ3lGNlpBV2JSaHZsSzRWRzNUamRYNk9SVkZNLVJISzE4SdIBzgFBVV95cUxPOUtVcXlHcU1LRFRLMmZHOEJJbDNOMmhldWQ2ZFJSV0dWQlpwT3JDRHphb3JjYmlHSHV5QlR5bkx4YXZ3cXBUd09sOGN0NW5NWTJPOEhTZFBKZUFrWE83LUwzU1FhOFV5VUt6cU5YeGxiMWxpbnFibGw4YVMxaXNEUFktU0tVOWd6YTdJeEZ3NTEzclNHT09GMHIzcC1KeEY4WnlSMDJ4cE9NeGdQT2E4UjNOSTkxTi03RkU1Yi1nNjM0cUhXT085Z1BzNzRnQQ?oc=5",
-   "source": "G1",
-   "date": "2026-11-21",
-   "rel": 0,
-   "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso UFSM: provas em novembro!",
@@ -584,7 +683,25 @@
    "date": "2026-10-27",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "UFS abre concurso público para professor com salário de R$ 26,3 mil",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlZtTGZKTHZqZGNJN1VvYld6b3lBTjcyUkpaT1BtV2xaVFk4YTlubTRNLWJLX1VBMXVFb1B3bVhfUVdFXzJoeTNra3Y1T0xvUy1HS1R5MlZ1RzJ6a1lpNGliOXBfQjdyRnNPTGhDaWdjbmJyQ3VSRmM2anBOOHJlR2hXalBCYllLd0pQa2dzQTFxSWFvUEpMN2pTd1VaZ3lGNlpBV2JSaHZsSzRWRzNUamRYNk9SVkZNLVJISzE4SdIBzgFBVV95cUxPOUtVcXlHcU1LRFRLMmZHOEJJbDNOMmhldWQ2ZFJSV0dWQlpwT3JDRHphb3JjYmlHSHV5QlR5bkx4YXZ3cXBUd09sOGN0NW5NWTJPOEhTZFBKZUFrWE83LUwzU1FhOFV5VUt6cU5YeGxiMWxpbnFibGw4YVMxaXNEUFktU0tVOWd6YTdJeEZ3NTEzclNHT09GMHIzcC1KeEY4WnlSMDJ4cE9NeGdQT2E4UjNOSTkxTi03RkU1Yi1nNjM0cUhXT085Z1BzNzRnQQ?oc=5",
+   "source": "G1",
+   "date": "2026-11-21",
+   "rel": 0,
+   "first_seen": "2026-12-08T22:15:50+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Abertas inscrições de concurso público para docentes do Magistério Superior na UFSM",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWVIRl9ucmlWN3FHLXJTTjZ4UGlUZmVUMU9GdWRRazFGMFN4ZEEyRkpXeXNXbWtlSmlrVWEzdlMyM1phbW5QQl81VlhTekluQWl5U3FTRmlOUk82Q3V6c2NYZk9hSHJkNVA1dUpmRW96c3BCbTU0a2N1RDgyUWFhLU5BcUFza09EUlRybEE4UDZDc0gwNDJySXJGZjRYSm1xM0R0dkZ2VGkzZHNFSndDWDI4YkfSAboBQVVfeXFMTWd3SldSTEJDZjBGQk5selR4VUNEQ2dldnRGTmgzTkV3c2UtaVh2TXFjMzBNcXplZTZWSkwtZUNsbEpQVU92NTczczFfemxBVkd3R1g0ZkdETEtOVlNyeF81YXpXalB0MzNDczlsRGEyVy1WZmFBaWRMWmJnOHp0bWRsM19zbWNjdkxsbXN4bjBLTjlMWTVtM3BWaGhGZEhDNEhxQk1CNzJrb2hXV0xnVG56RmZrQjVrdzln?oc=5",
+   "source": "UFSM",
+   "date": "2026-11-03",
+   "rel": 0,
+   "first_seen": "2026-12-08T22:15:50+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "A Universidade Federal de Sergipe lançou edital de concurso público para preenchimento de duas vagas de Professor Titular-Livre no Campus de São Cristóvão. As oportunidades destinam-se aos departamentos de Letras Vernáculas e de Letras Estrangeir",
@@ -593,7 +710,7 @@
    "date": "2026-11-22",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Universidade Federal de Sergipe abre concurso para professor titular-livre",
@@ -602,7 +719,7 @@
    "date": "2026-11-17",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Abertura de Edital de Concurso Público para Docentes do Magistério Superior na UFSM – 06 vagas",
@@ -611,7 +728,7 @@
    "date": "2026-11-03",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "UFSM abre novo concurso com salário de R$ 13,7 mil",
@@ -620,7 +737,7 @@
    "date": "2026-11-03",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Sergipe: veja as vagas previstas para 2026!",
@@ -629,16 +746,7 @@
    "date": "2026-10-29",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "UFS abre concurso para Professor Titular com salário de R$ 26 mil",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWNMbm1peXpLa3NjU29LcWZheGZxQTYyMG5KNzdrV0VxTkVrTUlDaGNCRTZydEI5SGNBeTNlVUxoeTUtXzNseWw5SmdETjM4aVNYUnl1UUtuZjFUcmNvNEN3SVJoeERlNS1KRTk0VE1IWGZlbGc5MFhlUnp3d0VrVnpMVUNvalpKbGtxZGxGby1lSjM4ZGM4MXJBZ2dLQW9NZXVUMTdrZWZkZGdYRW5FOHFqcGY2SHJVR0lfUVR3?oc=5",
-   "source": "Ache Concursos",
-   "date": "2026-11-17",
-   "rel": 0,
-   "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "UFSM em Cachoeira do Sul abre concurso público para duas vagas de docentes na área de Ciência da Computação",
@@ -647,7 +755,16 @@
    "date": "2026-11-03",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "UFS abre concurso para Professor Titular com salário de R$ 26 mil",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWNMbm1peXpLa3NjU29LcWZheGZxQTYyMG5KNzdrV0VxTkVrTUlDaGNCRTZydEI5SGNBeTNlVUxoeTUtXzNseWw5SmdETjM4aVNYUnl1UUtuZjFUcmNvNEN3SVJoeERlNS1KRTk0VE1IWGZlbGc5MFhlUnp3d0VrVnpMVUNvalpKbGtxZGxGby1lSjM4ZGM4MXJBZ2dLQW9NZXVUMTdrZWZkZGdYRW5FOHFqcGY2SHJVR0lfUVR3?oc=5",
+   "source": "Ache Concursos",
+   "date": "2026-11-17",
+   "rel": 0,
+   "first_seen": "2026-12-08T22:15:50+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Gabarito Concurso Ufersa Edital 030/2026: acompanhe a divulgação e consulta do resultado",
@@ -656,7 +773,7 @@
    "date": "2026-11-23",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos SE - Concursos abertos em Sergipe 2026",
@@ -665,7 +782,7 @@
    "date": "2026-12-04",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso UFSM: edital 252/2026 abre 6 vagas de professor no RS",
@@ -674,7 +791,7 @@
    "date": "2026-12-02",
    "rel": 0,
    "first_seen": "2026-12-08T22:15:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso para agentes de trânsito de Ponta Grossa tem regras alteradas; veja os novos critérios",
@@ -791,7 +908,7 @@
    "date": "2026-12-07",
    "rel": 0,
    "first_seen": "2026-12-08T05:34:25+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso PM AC: contrato assinado com o IDECAN",
@@ -944,7 +1061,7 @@
    "date": "2026-12-03",
    "rel": 0,
    "first_seen": "2026-12-05T22:57:19+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Polícia Penal RS: edital é publicado com 213 vagas",
@@ -1097,7 +1214,7 @@
    "date": "2026-12-09",
    "rel": 0,
    "first_seen": "2026-12-04T19:38:41+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso PC MA: mais de MIL vagas; provas aplicadas!",
@@ -1106,7 +1223,7 @@
    "date": "2026-12-07",
    "rel": 0,
    "first_seen": "2026-12-04T19:38:41+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso PM SP Soldado: 2 mil vagas e até R$ 5,4 mil! Participe",
@@ -1115,7 +1232,7 @@
    "date": "2026-12-07",
    "rel": 0,
    "first_seen": "2026-12-04T19:38:41+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso TCE RJ: proposta orçamentária prevê novo edital!",
@@ -1178,7 +1295,7 @@
    "date": "2026-12-03",
    "rel": 0,
    "first_seen": "2026-12-04T09:07:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Mais aprovados no concurso da Câmara de Fortaleza devem ser convocados em janeiro, diz Leo Couto",
@@ -1187,7 +1304,7 @@
    "date": "2026-12-03",
    "rel": 0,
    "first_seen": "2026-12-04T09:07:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "VER DETALHES",
@@ -1214,7 +1331,7 @@
    "date": "2026-12-02",
    "rel": 0,
    "first_seen": "2026-12-03T13:10:45+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Isenção de taxa em concursos: veja quem pode pedir e como fazer",
@@ -1223,7 +1340,7 @@
    "date": "2026-10-28",
    "rel": 0,
    "first_seen": "2026-12-03T13:10:45+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Polícia Civil ES: 1.052 vagas; resultado final da objetiva!",
@@ -1322,7 +1439,7 @@
    "date": "2026-12-07",
    "rel": 0,
    "first_seen": "2026-12-02T08:34:51+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Seduc CE 2026: prova objetiva em 22 de novembro!",
@@ -1412,7 +1529,7 @@
    "date": "2026-11-26",
    "rel": 0,
    "first_seen": "2026-12-01T07:33:08+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso da PMPR terá mil vagas para soldados e Ponta Grossa estará entre as regiões de disputa",
@@ -1457,7 +1574,7 @@
    "date": "2026-10-28",
    "rel": 0,
    "first_seen": "2026-11-29T23:00:31+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Cidade do Cariri paraibano terá concurso para premiar histórias ‘mentirosas’, engraçadas e mal-assombradas",
@@ -1514,22 +1631,22 @@
    "last_seen": "2026-11-29T23:00:31+00:00"
   },
   {
-   "title": "GOVERNO LANÇA CONCURSO NACIONAL DE LITERATURA",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OTHRMaW04bGlpcWtsLWh4WWs0ZHNzZ2tWWEt4VGZGcHhtM3RWRkQ4aXN3ZndMZmNxMDZKVGE3NE5yb3lwUXRKNWpuVGR3SE1Qd1AwNExqRU5XZ0hzNEdZUjRKRlZMRXVJVmpSd0dRVnVHOU9qSlk1Rm1oRFhRQQ?oc=5",
-   "source": "https://revista.tempo.co.mz/",
-   "date": "2026-11-15",
-   "rel": 0,
-   "first_seen": "2026-11-28T13:57:57+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
    "title": "CFM prepara a abertura de concursos para permitir a participação de operadores privados na exploração da rede ferroviária nacional",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5emhxUlZWcDJDdVJpdmRPbG9iOGE4SkN2d0dIeHhtNlMzc21pMnk2Y0VTdHFIQ0wtX3k3Qk9FUGZrREw4Mk14WVJoVFJmM3lFTnB2bnR6ZTNQZw?oc=5",
    "source": "Integrity Magazine",
    "date": "2026-11-28",
    "rel": 0,
    "first_seen": "2026-11-28T13:57:57+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "GOVERNO LANÇA CONCURSO NACIONAL DE LITERATURA",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OTHRMaW04bGlpcWtsLWh4WWs0ZHNzZ2tWWEt4VGZGcHhtM3RWRkQ4aXN3ZndMZmNxMDZKVGE3NE5yb3lwUXRKNWpuVGR3SE1Qd1AwNExqRU5XZ0hzNEdZUjRKRlZMRXVJVmpSd0dRVnVHOU9qSlk1Rm1oRFhRQQ?oc=5",
+   "source": "https://revista.tempo.co.mz/",
+   "date": "2026-11-15",
+   "rel": 0,
+   "first_seen": "2026-11-28T13:57:57+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Detran DF: anunciado para 182 vagas; confira!",
@@ -1538,7 +1655,7 @@
    "date": "2026-11-25",
    "rel": 0,
    "first_seen": "2026-11-28T13:57:57+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "“Venho da Palestina.” Carevision vence concurso Pitch da Web Summit 2026",
@@ -1646,7 +1763,7 @@
    "date": "2026-11-09",
    "rel": 0,
    "first_seen": "2026-11-27T00:58:24+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso PM PI: 1.001 vagas; provas aplicadas!",
@@ -1655,7 +1772,7 @@
    "date": "2026-12-07",
    "rel": 0,
    "first_seen": "2026-11-27T00:58:24+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso da Transpetro terá novos locais de prova em quatro estados",
@@ -1835,7 +1952,7 @@
    "date": "2026-11-24",
    "rel": 0,
    "first_seen": "2026-11-25T01:17:34+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso IBGE é solicitado! 900 vagas efetivas; até R$ 24 mil",
@@ -1844,7 +1961,7 @@
    "date": "2026-10-20",
    "rel": 0,
    "first_seen": "2026-11-25T01:17:34+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Governo esclarece que o concurso público de Machipanda não foi cancelado",
@@ -1961,7 +2078,7 @@
    "date": "2026-12-01",
    "rel": 0,
    "first_seen": "2026-11-24T03:11:58+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso SES PE: 2 mil vagas e comissão formada; confira!",
@@ -1970,7 +2087,7 @@
    "date": "2026-11-17",
    "rel": 0,
    "first_seen": "2026-11-24T03:11:58+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso PRF Administrativo: 264 vagas solicitadas. Confira!",
@@ -1979,7 +2096,7 @@
    "date": "2026-11-16",
    "rel": 0,
    "first_seen": "2026-11-24T03:11:58+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso PRF 2027: saiba as últimas notícias!",
@@ -1988,7 +2105,7 @@
    "date": "2026-12-04",
    "rel": 0,
    "first_seen": "2026-11-24T03:11:58+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Bombeiros 2027: panorama dos editais previstos!",
@@ -2090,13 +2207,22 @@
    "last_seen": "2026-11-24T03:11:58+00:00"
   },
   {
+   "title": "FUNDEC Economic Outlook: FUNAE Prevê Lançar Novos Concursos de Electrificação Rural no Início de 2027",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckZmQXdnZ0h1YnZRelFmdzJ5MmtsSXR0ZUJTSHVXcU9zdGFycG1Eb3ctajNqb2ZyMmJLVnV2cG1aVTdabnVab1p4Mm8yb2ZEb0dxaG02UzlwVklFRWZyOTlTYzN5OGVOS3BHZTkzQld3ZW5OZnF3ODc0Z2dIYTdQTW5wbnFUM1RzbGZVV1c4OUxYdHJzMUpwZUdyeEZ3azRhZ2Z6NlNGWU5Rdi1TTVZlQmE2VzA4d216N1RDc2M3dURYTmJGVHd1TTgwUWtIa1JFTmZ2Y3ZOYXFRTU95Q3VJYm1UeEhvMGF2bC1zSg?oc=5",
+   "source": "Diario Economico",
+   "date": "2026-11-23",
+   "rel": 1,
+   "first_seen": "2026-11-23T15:46:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
    "title": "Concurso Federais: ministra confirma novos editais e convocações",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQallheEZKZ3BxMlF1cEw4RmpYY2hxc09mZWhqY0xfeG9vblctTm5FT25ydERidC1tTk9iTUoyY294RTBlRUdKMDZKMl9yeS1wTzh6eWo2Q3Uzd3N1OG5TVFJYYkMtRWFTMHZKRVI4amNrWmtORXBWbl9JYkpkNmVpVmNnaVFZNlFKanVFbTlpX3Btdl8xQWJBUFRoOWx0ek3SAaQBQVVfeXFMTXY4dWRKRVllMjZ5OVZvcGFSWGVMQW1yZlVqUG9xekFXNEJiQzduM2JwQUNzR0ZPdTFWNDNLQnh6eElaemZQV2ZweW1JdDZBNDQxZ1RublNncFNOYzZITmZoeEFCT3FoQmJVY3VvaGlVTHhCcjM4MERHQXo2UkN3OUNSTmVfMnpjUVpGOGY0SURtS2RXUW1PYnliUEF6c2ZFX2VFTzA?oc=5",
    "source": "Estratégia Concursos",
    "date": "2026-11-16",
    "rel": 0,
    "first_seen": "2026-11-23T15:46:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Candidato é impedido de fazer concurso após não conseguir tirar aliança do dedo",
@@ -2105,16 +2231,7 @@
    "date": "2026-11-23",
    "rel": 0,
    "first_seen": "2026-11-23T15:46:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "FUNDEC Economic Outlook: FUNAE Prevê Lançar Novos Concursos de Electrificação Rural no Início de 2027",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckZmQXdnZ0h1YnZRelFmdzJ5MmtsSXR0ZUJTSHVXcU9zdGFycG1Eb3ctajNqb2ZyMmJLVnV2cG1aVTdabnVab1p4Mm8yb2ZEb0dxaG02UzlwVklFRWZyOTlTYzN5OGVOS3BHZTkzQld3ZW5OZnF3ODc0Z2dIYTdQTW5wbnFUM1RzbGZVV1c4OUxYdHJzMUpwZUdyeEZ3azRhZ2Z6NlNGWU5Rdi1TTVZlQmE2VzA4d216N1RDc2M3dURYTmJGVHd1TTgwUWtIa1JFTmZ2Y3ZOYXFRTU95Q3VJYm1UeEhvMGF2bC1zSg?oc=5",
-   "source": "Diario Economico",
-   "date": "2026-11-23",
-   "rel": 1,
-   "first_seen": "2026-11-23T15:46:09+00:00",
-   "last_seen": "2026-11-29T23:00:31+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "38ª Noite da Poesia anuncia vencedores de concurso com mais de mil inscrições",
@@ -2249,7 +2366,7 @@
    "date": "2026-11-21",
    "rel": 0,
    "first_seen": "2026-11-21T22:05:16+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso de Fanfarras e Bandas 2026 começa com apresentações da Série B em Itaituba",
@@ -2357,7 +2474,7 @@
    "date": "2026-12-11",
    "rel": 0,
    "first_seen": "2026-11-20T13:53:24+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "TGREDCO Issues Tender For 3,000 MW Solar Projects With 6,000 MWh Energy Storage Across India",
@@ -2429,7 +2546,7 @@
    "date": "2026-11-19",
    "rel": 0,
    "first_seen": "2026-11-19T23:26:58+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Delegado PC AP: confira tudo sobre as 8 fases da seleção",
@@ -2438,7 +2555,7 @@
    "date": "2026-11-19",
    "rel": 0,
    "first_seen": "2026-11-19T23:26:58+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Cartórios 2027: veja certames abertos e previstos",
@@ -2447,7 +2564,7 @@
    "date": "2026-11-17",
    "rel": 0,
    "first_seen": "2026-11-19T23:26:58+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "EXCLUSIVO: A CMAM de Moçambique Exige uma Garantia de $3 Milhões num Concurso de Kits de Medicamentos de $3,131,546.33, um Muro de 96 Por Cento em Torno de um Contrato que Fecha a Propostas a 2 de Dezembro",
@@ -2474,7 +2591,7 @@
    "date": "2026-11-03",
    "rel": 0,
    "first_seen": "2026-11-19T14:12:16+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso SEE SP publica edital com cinco mil vagas para professores",
@@ -2519,7 +2636,7 @@
    "date": "2026-11-18",
    "rel": 1,
    "first_seen": "2026-11-18T23:19:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Já são conhecidos os resultados do concurso do Banco de Moçambique",
@@ -2609,7 +2726,7 @@
    "date": "2026-11-17",
    "rel": 0,
    "first_seen": "2026-11-17T23:47:36+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso CBM/MA 2026: acompanhe a divulgação e consulta do resultado",
@@ -2636,7 +2753,7 @@
    "date": "2026-11-14",
    "rel": 0,
    "first_seen": "2026-11-17T14:12:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Federais 2027: ministra prevê PRF, INSS e CNU 3",
@@ -2762,7 +2879,7 @@
    "date": "2026-11-15",
    "rel": 0,
    "first_seen": "2026-11-16T13:26:07+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Promotor 2027: confira a lista ATUALIZADA!",
@@ -2771,7 +2888,7 @@
    "date": "2026-12-09",
    "rel": 0,
    "first_seen": "2026-11-16T13:26:07+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Orgulho Nerd SP 2026 lança inscrições para concurso de cosplay novo template",
@@ -2852,7 +2969,7 @@
    "date": "2026-11-13",
    "rel": 0,
    "first_seen": "2026-11-14T11:31:42+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Supply and installation of solar system to selected School in Niger State",
@@ -2924,7 +3041,7 @@
    "date": "2026-12-09",
    "rel": 0,
    "first_seen": "2026-11-13T05:54:34+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Polícia Penal PE: saiba como fazer a sua inscrição",
@@ -2933,7 +3050,7 @@
    "date": "2026-11-12",
    "rel": 0,
    "first_seen": "2026-11-13T05:54:34+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso TJ GO: tribunal prevê contratação da banca em 2027",
@@ -2969,7 +3086,7 @@
    "date": "2026-11-09",
    "rel": 0,
    "first_seen": "2026-11-12T11:52:46+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso BH: veja editais previstos na capital para 2026!",
@@ -2978,7 +3095,7 @@
    "date": "2026-10-27",
    "rel": 0,
    "first_seen": "2026-11-12T11:52:46+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso da Transpetro terá novos locais de prova em quatro estados",
@@ -3077,7 +3194,7 @@
    "date": "2026-11-11",
    "rel": 0,
    "first_seen": "2026-11-11T17:50:53+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "VER DETALHES",
@@ -3248,7 +3365,7 @@
    "date": "2026-11-05",
    "rel": 0,
    "first_seen": "2026-11-08T11:31:24+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "O jovem de Ha Tinh ganha o primeiro prêmio no concurso \"Vietnamese Music Arena\".",
@@ -3392,7 +3509,7 @@
    "date": "2026-11-04",
    "rel": 0,
    "first_seen": "2026-11-06T11:46:28+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Design, Supply and Installation for Ödemiş (İzmir) Solar Power Plant (SPP) Project",
@@ -3446,7 +3563,7 @@
    "date": "2026-11-05",
    "rel": 0,
    "first_seen": "2026-11-05T17:51:50+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Contracting for the Supply of the Lithium Battery System",
@@ -3518,7 +3635,7 @@
    "date": "2026-10-21",
    "rel": 0,
    "first_seen": "2026-11-04T17:47:07+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Confira os vencedores dos concursos de K-Pop do Pichau Arena 2026",
@@ -3716,7 +3833,7 @@
    "date": "2026-11-03",
    "rel": 0,
    "first_seen": "2026-11-04T05:52:18+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Com edital vigente, novo concurso SES GO é recomendado; veja!",
@@ -3788,7 +3905,7 @@
    "date": "2026-11-03",
    "rel": 0,
    "first_seen": "2026-11-03T17:44:27+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Germany awards 288 MW in rooftop solar tender as interest rebounds",
@@ -4058,7 +4175,7 @@
    "date": "2026-10-27",
    "rel": 0,
    "first_seen": "2026-10-30T17:36:56+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso PMPE 2026: 1.320 vagas! Provas em fevereiro",
@@ -4067,7 +4184,7 @@
    "date": "2026-11-24",
    "rel": 0,
    "first_seen": "2026-10-30T17:36:56+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "TJ-PB tem concurso com 50 vagas e salário de R$ 7,5 mil",
@@ -4076,7 +4193,7 @@
    "date": "2026-10-30",
    "rel": 0,
    "first_seen": "2026-10-30T17:36:56+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Arena Info by Samsung Odyssey realiza campeonato gamer, concurso cosplay e karaokê",
@@ -4151,15 +4268,6 @@
    "last_seen": "2026-10-31T11:28:14+00:00"
   },
   {
-   "title": "Concursos militares expõem 22 mil toneladas de aço e 24 câmaras num ‘bunker’ de comando nuclear russo nos Urais",
-   "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPR1FscThZTjhWbGtzRGEzMUtyOFB3dzdzY0tSeWZtS05Ga1RjandlTjZ3elJKUk12RzVDOEVsZnZ3c0ttOWdKRmRubi0tVGhzNjdpU2FnZjFwdURDTjdUZXZNRVp0TTc1c081Yzk4eWxkMXFFQ3VhMnEtU3RCSV9oUEs4ZnFKY1dIRWlrWlRLR3JqZ2hzZEhiUGl3QkwtWGRPODNTVko1YTZ2UURSVVhOUWdobHVGX2dXazU3YUxFTG5jN0xXb1Q1X3VlOV85X2s2UmNWOHVmejQxV3BmOFVvUFJzaGpHcXhYaW9POVpYREdueHg4X3JqR21KeUdFZHRYdmRwdUptOEI2N0M1VTNLR2cxeGpKMEdRblpQM0YzS2JXM09CenA4VWdzenlIR25aUlVqT1dYU3BYR0lIenktOWZNeUdHb1VlUHFQZ0JZVF92aFctbFRQUktmbmpGckRSaHM1RGZTVE5UMkw1M09PWld4T1F4b3VrbEVJY1NxMlBVa3UxMFpEWW1zTmRxUjVkZ2dpaThpeG5pMklYTW41LWFwMUpHeXJNTkU1WXhLTlE1RllPa1d3bGNmN09abmVTOWZqTXU2R1ZDRXpFWVYteklvYktEU1ljMDVheW04THVlaHVvQkg4TU9yenFMR3QzR1VvMUE1bjJzTmZUQUtsbDVOUXZnbHpRMUxkdk5JdzlWN3VibHVTdlk1SFBNQXFuQ2ZKUlc2VFRTckU?oc=5",
-   "source": "Expresso",
-   "date": "2026-09-27",
-   "rel": 0,
-   "first_seen": "2026-10-30T17:36:56+00:00",
-   "last_seen": "2026-10-30T17:36:56+00:00"
-  },
-  {
    "title": "Luís Neves nega ter pressionado o ex-secretário geral do MAI para fazer obras sem concurso público",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaEM4YTVIVDRseHF4VnN0aVdoYjB1d051cG5uYVBvR3FtZElHaXd1QU50ZTA0MlR4NGNiRDcwQUYtZUs2VjB4TGRnaTYzNkxFSWpORVBwSXhFby1lM0FSXzRaTkpuTVU5WThqLTExendyUmJCZU5TV2tJMk5qSUxyNDZueG9tQTU5VXhnQWxaZ3FOSU40YmhHMmxRUDdsWHB4djExSUxkYldmTG1ULS1yS3ZnYTI2QnVYMHlaODRXQlRXWnJka3J2RTdXRmo2eXJfUm9kVA?oc=5",
    "source": "Now Canal",
@@ -4196,40 +4304,13 @@
    "last_seen": "2026-10-31T05:33:50+00:00"
   },
   {
-   "title": "Moz22005-10453 - Consultancy Services for Technical Diagnosis, Solar Pv Expansion Design and Preparation of a Tender-Ready Works Procurement Package for the Nagonha Mini-Grid",
-   "url": "https://www.mozambiquetenders.com/tender/moz22005-10453-consultancy-services-technical-diagnosis-solar-pv-expansion-design-and-preparation-90ac3bd.php",
-   "source": "Mozambique Tenders",
-   "date": null,
-   "rel": 1,
-   "first_seen": "2026-10-30T11:32:08+00:00",
-   "last_seen": "2026-10-30T11:32:08+00:00"
-  },
-  {
-   "title": "VER DETALHES",
-   "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR 58K000141 CC0010 2026",
-   "source": "UFSA",
-   "date": null,
-   "rel": 0,
-   "first_seen": "2026-10-30T11:32:08+00:00",
-   "last_seen": "2026-10-30T11:32:08+00:00"
-  },
-  {
    "title": "Concursos Federais 2027 somam mais de 58 mil vagas previstas",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pc2NVa2hGTmZGYUFETHRaR3BQeVZyWi0xN0dIQnV3c3o0dWpDTDFpcTlNQ2Z0X2pqVDc4bktwaW1oN3JWRFVzZ3pMNVpiUmgtUW82ZURnUjNXc0VHcFlUZjdKUkNPZGNob3o0Z1pPcw?oc=5",
    "source": "Qconcursos Folha Dirigida",
    "date": "2026-10-29",
    "rel": 0,
    "first_seen": "2026-10-30T05:39:11+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "VER DETALHES",
-   "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=35A006541/CL/017/2026",
-   "source": "UFSA",
-   "date": null,
-   "rel": 0,
-   "first_seen": "2026-10-30T05:39:11+00:00",
-   "last_seen": "2026-10-30T05:39:11+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "MPPA RECOMENDA SUSPENSÃO DE LICITAÇÃO PARA CONCURSO PÚBLICO EM PORTO DE MOZ",
@@ -4304,31 +4385,13 @@
    "last_seen": "2026-10-31T11:28:14+00:00"
   },
   {
-   "title": "Salário de R$ 11,8 mil: TCE-GO abre concurso com 16 vagas para nível médio",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81NjZLWXFIbXVQTFFodl82aTNROEZ2aUNVRk5RQkpIUEw5d0haZEFKZElxc1l0WHU3VTg2QjRnQUNESTAxallNNGNuM2pUd3I0ZUo3OUpwR2g3aE9VbmhZbUxfMmd2dmwtMWFKdnNlbFJ2WkNieVU2b2pDNUg?oc=5",
-   "source": "Portal PaNoRaMa",
-   "date": "2026-10-06",
-   "rel": 0,
-   "first_seen": "2026-10-29T17:41:53+00:00",
-   "last_seen": "2026-10-30T17:36:56+00:00"
-  },
-  {
-   "title": "Request For Quotation For Provision Of A Mini-Grid Power Sta ......",
-   "url": "https://www.biddetail.com/latest-tenders/119973558$d592f754-4526-4d11-b74c-b092baaa15f4",
-   "source": "BidDetail",
-   "date": null,
-   "rel": 1,
-   "first_seen": "2026-10-29T17:41:53+00:00",
-   "last_seen": "2026-10-30T11:32:08+00:00"
-  },
-  {
    "title": "Concurso PM ES 2026: 1.008 vagas para Soldado e R$ 5,7 mil!",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVb1hMREljTHpUcWtmRWJRT2JoQkVDUDY1U2MwQlZMLXlJTTQ3ZDZKd1NZSGZCMXlrMXoxTWEyWkY1c184bjY3MDFPb0tjR3VFelcxNVRFTUxKUlE5R2RiSU9R?oc=5",
    "source": "Blog Gran Cursos Online",
    "date": "2026-10-27",
    "rel": 0,
    "first_seen": "2026-10-29T11:36:44+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "África do Sul: Falta de Gás Compromete Concurso Para Produção de Electricidade",
@@ -4374,24 +4437,6 @@
    "rel": 0,
    "first_seen": "2026-10-29T11:36:44+00:00",
    "last_seen": "2026-11-04T05:52:18+00:00"
-  },
-  {
-   "title": "Provision of solar powered borehole ,water troughs as a Support to 7 sustainable pastoral communities",
-   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477852",
-   "source": "Banco Mundial (API)",
-   "date": "28-Oct-202",
-   "rel": 1,
-   "first_seen": "2026-10-29T11:36:44+00:00",
-   "last_seen": "2026-10-30T05:39:11+00:00"
-  },
-  {
-   "title": "Supply and installation of 9kVA solar power systems for 13 JSS and 30kVA solar power systems for 13 SSS, provision of 10kVA to 70 digital literacy schools AND Provision of Solar powered Borehole for 13 JSS and 13 SSS",
-   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477799",
-   "source": "Banco Mundial (API)",
-   "date": "28-Oct-202",
-   "rel": 1,
-   "first_seen": "2026-10-29T11:36:44+00:00",
-   "last_seen": "2026-10-30T05:39:11+00:00"
   },
   {
    "title": "Concurso PM SC 2026: 500 vagas; provas em dezembro!",
@@ -4454,7 +4499,7 @@
    "date": "2026-10-27",
    "rel": 0,
    "first_seen": "2026-10-28T17:40:36+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Nível Médio 2027: editais previstos e oportunidades!",
@@ -4463,7 +4508,7 @@
    "date": "2026-12-08",
    "rel": 0,
    "first_seen": "2026-10-28T17:40:36+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Confira os editais dos concursos e processos seletivos disponíveis no Cariri; salários chegam a R$ 7 mil",
@@ -4493,22 +4538,13 @@
    "last_seen": "2026-10-31T05:33:50+00:00"
   },
   {
-   "title": "Kenya launches fiber backbone network tender",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWVR0MnJXb24yNVYyWHk4ZnRWT3c4ZEdreExLMnJMT3dxQmV1U2hQT29OZktraU5SY2VNdDRMMGUteGUzTWw2VzBrZF9NeVBQbHhlWUVjZ0QzSkVFMU44QzRVXzZ5enZLZnVTN1NNR3pzMnlXbjJoRDRtNGs5TDZPQkpjMVJvdURWdmRpSW8wTTJlRGNfZkJlRjJB?oc=5",
-   "source": "Connecting Africa",
-   "date": "2026-09-17",
-   "rel": 0,
-   "first_seen": "2026-10-28T11:36:12+00:00",
-   "last_seen": "2026-10-30T05:39:11+00:00"
-  },
-  {
    "title": "Concursos Públicos",
    "url": "https://www.edm.co.mz/concursos/divulgacoes",
    "source": "EDM",
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-28T05:36:27+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso de Porto de Moz (PA): 338 vagas previstas, banca indefinida e resumo em vídeo",
@@ -4517,7 +4553,7 @@
    "date": "2026-10-25",
    "rel": 0,
    "first_seen": "2026-10-28T05:36:27+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso de cartório: requisitos, ENAC e como se preparar",
@@ -4526,7 +4562,7 @@
    "date": "2026-10-26",
    "rel": 0,
    "first_seen": "2026-10-28T05:36:27+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Prefeito de Itaporanga projeta criação e concurso público da Guarda Municipal em 2027",
@@ -4535,7 +4571,7 @@
    "date": "2026-10-27",
    "rel": 0,
    "first_seen": "2026-10-28T05:36:27+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos e seleções: veja inscrições abertas no Ceará nesta segunda-feira (26)",
@@ -4544,7 +4580,7 @@
    "date": "2026-10-26",
    "rel": 0,
    "first_seen": "2026-10-28T05:36:27+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "BOCA DE JAMBU oficial: Porto de Moz. A Prefeitura. O Concurso Público. As Irregularidades. O MP e a Recomendação de Suspensão",
@@ -4643,7 +4679,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-27T17:44:42+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Governo acerta preparativos para o lançamento da Central de Aquisições do Estado",
@@ -4652,7 +4688,7 @@
    "date": "2026-10-22",
    "rel": 0,
    "first_seen": "2026-10-27T17:44:42+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
@@ -4715,7 +4751,106 @@
    "date": "2026-10-23",
    "rel": 0,
    "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso Polícia Civil RJ: FGV é a banca; edital iminente!",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80RV9JbHltRFNkRlA0Y1M0b21zdUd4d3RlVXA5eXlnRHFxak9lcmY2MlpsaGxwTktzWURhdFg3NU91WkJDcFQ2cVl4MkYxX1N0SmZHbmFhai1wVTU0ZXRmM0lGVWlhUEZhQjgyQmNyUDE?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-11-17",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso PM AL: 1.060 vagas! Provas em janeiro",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vQ0dkTXVWejBxdG9mMUxOVk4tNmFqVjV2dlpScUVsUW51aklMUTJFSjR0N2ZxU2t0dHpXY29jeEEya0JNenhEZjgtdWpoak53MEdDTEc0QmhOMDZsS2lhZkRR?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-11-04",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso Petrobras: Cesgranrio é a banca definida",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zNkpibmpMdE9qVWU5RkxLdkNvZm9pUTZXTmRScm0tQ2hVM3hBbUswTzNzbHdaVHhudWFYeFJWSVFVTnVEbkJUa1RPZUczbDlvRHpxaVJ0WlRISl9hMFk4c1Q3MC1XT00?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-12-02",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso PM PR em janeiro de 2027; MIL vagas e banca FGV!",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94NklURldaNGFyeXN2TTlOODF3cjBXZXMxNGQwVmxpOWFma1pMeVpxcXJQRTBJQ19mXzFRNlZ5QnpxS3NnWnBMVmNSejZCcmRmQzdDXzZnUUdlbDVGMmFvM1VB?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-12-08",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concursos Contabilidade 2026: editais previstos e oportunidades!",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zQzZyYm9WbkJBNV9RZ2d0djBrZGQzMVJUQVRCTl9KemJFdEFYcjc5emtocnVxa2FTYUNaU0xuaWRxVXpmbWhNV3JwNkxBWDg1ME4wV2F4Nmc5cGgyclpjeFRSMHFZcF9Sc2tlaEhB?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-12-09",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso TJ RJ: convocação para técnicos e analistas!",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40T1VpREstU1pVZENhQkh3Z3dXa3VFSGM1UXJMaXJjUXNNUFJOYXE3WUF1N1pUa0owbXBGaXB5dGZlRXRPYTNkOGZ0NDJTUTkzeVZ6S3EycXowbnhYbHVWaXFn?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-11-23",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concursos Polícia Militar: confira o panorama completo para 2027",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tTjQ2OWdGZ3NTZ25YOGdRTW42eVNJRW9WREpGbUduVDVydXBTQ0hMd0J0ZTN0aU1heEZVMWUwLWUybEJBS2E0elpsdHhMUjg2QXc2VGZjS0VpN29Wa3k3UzlLY2wwQnRURUppNUJWeTY?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-12-08",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso IBGE: 27.279 vagas; inscrições até 30/11!",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZUlqenlkM3R2Q3dCTUFHZm9sSVFRUmU0alV5U1djLTljcUlndFNVZDEwcmhuRmRZc24wdm03WWpNdE5iV3JlaFk2TFFSTkJDTWJkQ244eEV6MXNLOGNKSkY5YTNFWVRPdDBxcXNMYmtYZw?oc=5",
+   "source": "Nova Concursos",
+   "date": "2026-11-05",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concursos Polícia Penal 2027: confira as previsões!",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4TVUwQWVjLUlSTE1mV2hVM0dHZk5LeWpNT0hYV3hyMGZpOWVvRGVOc3JBbTFsQUVaa0ZacmxOTEpQYnlPbTFKeXU1c3ZvMHkwOWRDeFVkUWZrSGlmOVRkNDhQNjAxWjd1WVpXZ0d3?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-12-09",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso PC MT: edital em tratativas; confira!",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mVGxPcnJlam5zRXE3RExjRXRiN3JxTVQyeGxCOWlrVFVlbWxZbmVSN2xDZE56YW9ocWZSUmNXYVJ0SGtYZU5HcEdnTUNOZTdTVHVZcjN2VDlldnVKUWMwVDRB?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-11-17",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Concurso Bombeiros MG 2026: 449 vagas e até R$ 11,5 mil!",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56dk5qQjktWS10ZHcwc3J3QnM0dHFUUjlOSUFsYjNsQUxoNUxMVkYxQ2l4UDg2ZG9ZOGxDT3dtWDZCWE1JTDVkRFh6Z2p4Rjd1eUtIZTVxak1zaHg1b1kzc2pkcDNkQkFHQzJz?oc=5",
+   "source": "Blog Gran Cursos Online",
+   "date": "2026-10-22",
+   "rel": 0,
+   "first_seen": "2026-10-27T11:31:09+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso INSS: presidente confirma pedido de 10 mil vagas",
@@ -4727,109 +4862,10 @@
    "last_seen": "2026-12-13T19:47:03+00:00"
   },
   {
-   "title": "Concurso Polícia Civil RJ: FGV é a banca; edital iminente!",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80RV9JbHltRFNkRlA0Y1M0b21zdUd4d3RlVXA5eXlnRHFxak9lcmY2MlpsaGxwTktzWURhdFg3NU91WkJDcFQ2cVl4MkYxX1N0SmZHbmFhai1wVTU0ZXRmM0lGVWlhUEZhQjgyQmNyUDE?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-11-17",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso PM AL: 1.060 vagas! Provas em janeiro",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vQ0dkTXVWejBxdG9mMUxOVk4tNmFqVjV2dlpScUVsUW51aklMUTJFSjR0N2ZxU2t0dHpXY29jeEEya0JNenhEZjgtdWpoak53MEdDTEc0QmhOMDZsS2lhZkRR?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-11-04",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
    "title": "Concurso INSS 2027: Pedido de 10 mil vagas confirmado!",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ec2xHeldnYS1pQm14NGlDd255SEVfbTF5M3VWVHJNWDFYbkkyVk93RU9PYmU1cnV5OVAwS29FdzJ5TDVWNThWN0FQMEYyYkNubklFQUl3OWJSZlN2YnRfRlJPb19VQ2RqMmhiM1lJLV9IQQ?oc=5",
    "source": "Nova Concursos",
    "date": "2026-11-25",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso Petrobras: Cesgranrio é a banca definida",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zNkpibmpMdE9qVWU5RkxLdkNvZm9pUTZXTmRScm0tQ2hVM3hBbUswTzNzbHdaVHhudWFYeFJWSVFVTnVEbkJUa1RPZUczbDlvRHpxaVJ0WlRISl9hMFk4c1Q3MC1XT00?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-12-02",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concursos Contabilidade 2026: editais previstos e oportunidades!",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zQzZyYm9WbkJBNV9RZ2d0djBrZGQzMVJUQVRCTl9KemJFdEFYcjc5emtocnVxa2FTYUNaU0xuaWRxVXpmbWhNV3JwNkxBWDg1ME4wV2F4Nmc5cGgyclpjeFRSMHFZcF9Sc2tlaEhB?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-12-09",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso TJ RJ: convocação para técnicos e analistas!",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40T1VpREstU1pVZENhQkh3Z3dXa3VFSGM1UXJMaXJjUXNNUFJOYXE3WUF1N1pUa0owbXBGaXB5dGZlRXRPYTNkOGZ0NDJTUTkzeVZ6S3EycXowbnhYbHVWaXFn?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-11-23",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso PM PR em janeiro de 2027; MIL vagas e banca FGV!",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94NklURldaNGFyeXN2TTlOODF3cjBXZXMxNGQwVmxpOWFma1pMeVpxcXJQRTBJQ19mXzFRNlZ5QnpxS3NnWnBMVmNSejZCcmRmQzdDXzZnUUdlbDVGMmFvM1VB?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-12-08",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concursos Polícia Militar: confira o panorama completo para 2027",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tTjQ2OWdGZ3NTZ25YOGdRTW42eVNJRW9WREpGbUduVDVydXBTQ0hMd0J0ZTN0aU1heEZVMWUwLWUybEJBS2E0elpsdHhMUjg2QXc2VGZjS0VpN29Wa3k3UzlLY2wwQnRURUppNUJWeTY?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-12-08",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso IBGE: 27.279 vagas; inscrições até 30/11!",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZUlqenlkM3R2Q3dCTUFHZm9sSVFRUmU0alV5U1djLTljcUlndFNVZDEwcmhuRmRZc24wdm03WWpNdE5iV3JlaFk2TFFSTkJDTWJkQ244eEV6MXNLOGNKSkY5YTNFWVRPdDBxcXNMYmtYZw?oc=5",
-   "source": "Nova Concursos",
-   "date": "2026-11-05",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concursos Polícia Penal 2027: confira as previsões!",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4TVUwQWVjLUlSTE1mV2hVM0dHZk5LeWpNT0hYV3hyMGZpOWVvRGVOc3JBbTFsQUVaa0ZacmxOTEpQYnlPbTFKeXU1c3ZvMHkwOWRDeFVkUWZrSGlmOVRkNDhQNjAxWjd1WVpXZ0d3?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-12-09",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso PC MT: edital em tratativas; confira!",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mVGxPcnJlam5zRXE3RExjRXRiN3JxTVQyeGxCOWlrVFVlbWxZbmVSN2xDZE56YW9ocWZSUmNXYVJ0SGtYZU5HcEdnTUNOZTdTVHVZcjN2VDlldnVKUWMwVDRB?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-11-17",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Concurso Bombeiros MG 2026: 449 vagas e até R$ 11,5 mil!",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56dk5qQjktWS10ZHcwc3J3QnM0dHFUUjlOSUFsYjNsQUxoNUxMVkYxQ2l4UDg2ZG9ZOGxDT3dtWDZCWE1JTDVkRFh6Z2p4Rjd1eUtIZTVxak1zaHg1b1kzc2pkcDNkQkFHQzJz?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-10-22",
    "rel": 0,
    "first_seen": "2026-10-27T11:31:09+00:00",
    "last_seen": "2026-12-13T19:47:03+00:00"
@@ -5123,22 +5159,13 @@
    "last_seen": "2026-11-01T11:28:06+00:00"
   },
   {
-   "title": "Concurso PCDF 2026: 465 vagas previstas; até R$ 26,6 mil!",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxQV9iTFJadTdBNjJCSkNCcjZrVmx5ckt4Y1kxZUV2WTE1emY1NkF4dXBubmJpbmc2STFqeXN0c2xxekZmbXAzaU51aC1WbUoyY0dBaGpyTk5YVmdySkhPUw?oc=5",
-   "source": "Blog Gran Cursos Online",
-   "date": "2026-09-01",
-   "rel": 0,
-   "first_seen": "2026-10-27T11:31:09+00:00",
-   "last_seen": "2026-10-30T17:36:56+00:00"
-  },
-  {
    "title": "Justifiquei meu voto, posso fazer concurso ou tomar posse? Veja!",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PcnhMV2c1S2lpa2kwWDFiRVExTG1jWVdIcDBqRm11VWFNSWJtSUM0ejd2X3NBd3pDWkZDQlF4aVhKVUxpYVdXSnQ0U2tuVk9XMHB5VTg3VE1QSi1halREdTBJOG5ncmtvQkZ6dlYtaWxfQzFsRDFMZUVzRkw?oc=5",
    "source": "Qconcursos Folha Dirigida",
    "date": "2026-10-26",
    "rel": 0,
    "first_seen": "2026-10-26T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos de Polícia 2026: Atualizado! Veja as oportunidades",
@@ -5165,7 +5192,7 @@
    "date": "2026-10-23",
    "rel": 0,
    "first_seen": "2026-10-23T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Receita Federal: FGV contratada, 146 vagas iminentes!",
@@ -5174,7 +5201,7 @@
    "date": "2026-12-11",
    "rel": 0,
    "first_seen": "2026-10-23T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Germany kicks off 2.2-GW ground-mounted solar tender",
@@ -5192,7 +5219,7 @@
    "date": "2026-10-22",
    "rel": 0,
    "first_seen": "2026-10-22T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Curitiba PR: 348 vagas; provas em dezembro!",
@@ -5228,7 +5255,7 @@
    "date": null,
    "rel": 1,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Renewable Energy Tenders",
@@ -5237,7 +5264,7 @@
    "date": null,
    "rel": 1,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "CONVITE PARA PRÉ-QUALIFICAÇÃO – Seleção de Produtor Independente de Energia para uma Central de Energia Solar Fotovoltaica de 30MWac",
@@ -5246,7 +5273,7 @@
    "date": null,
    "rel": 1,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "INVITATION FOR PREQUALIFICATION-Selection of Independent Power Producer for one 30MWac Solar Photovoltaic Power Plant",
@@ -5255,7 +5282,7 @@
    "date": null,
    "rel": 1,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Formulário de Solicitação de Item (Descarregar)",
@@ -5264,7 +5291,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Abertos",
@@ -5273,7 +5300,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Adjudicados",
@@ -5282,7 +5309,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Cancelados",
@@ -5291,7 +5318,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Invalidados",
@@ -5300,7 +5327,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos de Fornecimento de B..",
@@ -5309,7 +5336,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos de Admissão de Pess..",
@@ -5318,7 +5345,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "CONCURSO PÚBLICO N° 187/W/MOZNORTE/RFB/2025- Construção de Infraestruturas da REN, BL4 e Chipange Chetu na Província de Niassa (Mecula e Sanga)",
@@ -5327,7 +5354,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Público n°: 261/NCS/PERS/RFB/2025: Contratação do serviço de conceptualização e produção de materiais de comunicação audiovisuais e implementação de campanhas de comunicação do Programa MozRural",
@@ -5336,7 +5363,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso Público n°: 260/NCS/PERS/RFB/2025: Prestação de Serviços de Gráfica e Serigrafia no Contexto da Implementação da Estratégia de Comunicação do Programa MozRural",
@@ -5345,7 +5372,7 @@
    "date": null,
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "First Capital Bank Premeia Artistas Nacionais em Concurso de Arte Contemporânea",
@@ -5354,16 +5381,7 @@
    "date": "2026-10-20",
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
-  },
-  {
-   "title": "Governo regulamenta aposentação obrigatória e reforça controlo das aquisições públicas",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ25iTHZIdGU2SGdaeTJ4QUJLVWctWFlwYmhoQ1ZrUGZxUEdVQk04Q19MRWpUSmt5cGRqUWcwNTd3bXhfRnZkTWhkei1lNVh0WWhfTDRnR01mMnNyX0Vfell1b2puTDZFMmpoQVdoMWoyQk1LMlpsTGNOQ1hBRE56TTl4c3Fsb2lVd1Y3RVlReFZFcXBWNW1xS2U1WWVvV1RuUENsRjlvcXNZcVk?oc=5",
-   "source": "O País - A verdade como notícia",
-   "date": "2026-10-20",
-   "rel": 0,
-   "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Zhongmei vence dois concursos milionários da ANE e tem Danúbio Lado como sócio maioritário",
@@ -5372,7 +5390,16 @@
    "date": "2026-10-20",
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
+  },
+  {
+   "title": "Governo regulamenta aposentação obrigatória e reforça controlo das aquisições públicas",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ25iTHZIdGU2SGdaeTJ4QUJLVWctWFlwYmhoQ1ZrUGZxUEdVQk04Q19MRWpUSmt5cGRqUWcwNTd3bXhfRnZkTWhkei1lNVh0WWhfTDRnR01mMnNyX0Vfell1b2puTDZFMmpoQVdoMWoyQk1LMlpsTGNOQ1hBRE56TTl4c3Fsb2lVd1Y3RVlReFZFcXBWNW1xS2U1WWVvV1RuUENsRjlvcXNZcVk?oc=5",
+   "source": "O País - A verdade como notícia",
+   "date": "2026-10-20",
+   "rel": 0,
+   "first_seen": "2026-10-20T00:00:00+00:00",
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Ministério dos Transportes e Logística recorre da suspensão do concurso de Machipanda apesar de suspeitas de corrupção",
@@ -5381,7 +5408,7 @@
    "date": "2026-10-20",
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos MT 2026: editais abertos e previstos em Mato Grosso!",
@@ -5390,7 +5417,7 @@
    "date": "2026-12-08",
    "rel": 0,
    "first_seen": "2026-10-20T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Rio de Janeiro: iniciais de até R$ 26,9 mil!",
@@ -5435,7 +5462,7 @@
    "date": "2026-10-19",
    "rel": 0,
    "first_seen": "2026-10-19T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Ceará 2026: panorama dos editais. Atualizado!",
@@ -5444,7 +5471,7 @@
    "date": "2026-10-19",
    "rel": 0,
    "first_seen": "2026-10-19T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Mozambique opens tender for 600 rural mobile sites",
@@ -5471,7 +5498,7 @@
    "date": "2026-11-09",
    "rel": 0,
    "first_seen": "2026-10-16T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso gratuito da ONU convida crianças e jovens a criar cartazes sobre o futuro da alimentação",
@@ -5480,7 +5507,7 @@
    "date": "2026-10-16",
    "rel": 0,
    "first_seen": "2026-10-16T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Moçambique adjudica obras em 485 km de estradas de duas províncias por 292,8 ME",
@@ -5507,7 +5534,7 @@
    "date": "2026-12-09",
    "rel": 0,
    "first_seen": "2026-10-14T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Governo esclarece que concurso de Machipanda não foi cancelado",
@@ -5705,7 +5732,7 @@
    "date": "2026-12-08",
    "rel": 0,
    "first_seen": "2026-09-29T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Saiba mais detalhes do concurso público unificado da Prefeitura de Curitiba",
@@ -5777,7 +5804,7 @@
    "date": "2026-11-05",
    "rel": 0,
    "first_seen": "2026-09-18T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concursos Santa Catarina 2026: editais previstos e abertos",
@@ -5786,7 +5813,7 @@
    "date": "2026-11-04",
    "rel": 0,
    "first_seen": "2026-09-18T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso SES TO 2026: 5.124 vagas; até R$ 17,7 mil!",
@@ -5795,7 +5822,7 @@
    "date": "2026-11-04",
    "rel": 0,
    "first_seen": "2026-09-18T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Galeria de Concurso 'Pré-escola em Moçambique: Flor da Manhã' - 1",
@@ -5813,7 +5840,7 @@
    "date": "2026-12-11",
    "rel": 0,
    "first_seen": "2026-09-17T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Fundação Nacional dos Povos Indígenas retifica concurso e altera período de inscrições para especialistas temporários",
@@ -5831,7 +5858,7 @@
    "date": "2026-12-08",
    "rel": 0,
    "first_seen": "2026-09-16T00:00:00+00:00",
-   "last_seen": "2026-12-13T19:47:03+00:00"
+   "last_seen": "2026-12-14T22:06:25+00:00"
   },
   {
    "title": "Concurso para professor efetivo no Ceará 2026: SEDUC abre 2.000 vagas",
@@ -5931,24 +5958,6 @@
    "rel": 0,
    "first_seen": "2026-09-02T00:00:00+00:00",
    "last_seen": "2026-10-31T17:27:38+00:00"
-  },
-  {
-   "title": "Instituto de Investigação Agrária Abre Concurso Para Fornecimento de Equipamento Informático",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON0xKQUZRWGVaRE9sV2Vqc1AxV3Rrckg3ZFBna2FuWEctdnF0ZjZONFlsdEpGU0VOSFFUcldmc1pLNEc4WVNaeDNhblQ1dUZoeDJRSXJRTy1IVFNvaVdHQ3ZwdUUxTEtmNzVaenlNSFZSUGl4MWxSQTEtd2RlZXJOMnQ2ZFFwMTU3TTFrOThzS2gyeDVLaU1zMEMtNzV0ZWJTbzBSVWtWMzN0SllpSmljQ29GYUxMeHJpcHgyQk41RDVJVm95TXpqYXV3QnVkYndkU3VlRjJ5c1Z2WVNRd29mRVllS1hQN2hUZ2FNMVVB?oc=5",
-   "source": "Diario Economico",
-   "date": "2026-08-31",
-   "rel": 0,
-   "first_seen": "2026-08-31T00:00:00+00:00",
-   "last_seen": "2026-10-30T05:39:11+00:00"
-  },
-  {
-   "title": "Prefeitura de Inaciolândia GO publica concurso com 50 vagas",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0szOW9oVTRBbm45TnUzYnB4M1pVVXJvMjZCMlJUSERiajM1VGUyZFcxa3MxdTByWnlHbjY3dUE2bDZqeTZwVkNvTTBJWWlScG1VRXlaWkVUM3UwS1JfTUl4R2hzbUhsT24yZ1V5LTJsWTB3dDdFWVd6NWZURGEtajg3RlBCSktBTXlXNDFYYVR4TXdY?oc=5",
-   "source": "Qconcursos Folha Dirigida",
-   "date": "2026-08-31",
-   "rel": 0,
-   "first_seen": "2026-08-31T00:00:00+00:00",
-   "last_seen": "2026-10-30T05:39:11+00:00"
   }
  ]
 }
