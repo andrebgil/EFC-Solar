@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:43:10+00:00",
+ "updated": "2026-12-18T20:59:10+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -135,9 +135,9 @@
   },
   {
    "name": "UFSA",
-   "ok": true,
-   "n": 60,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "CEDSIF",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 294,
+   "n": 274,
    "err": null
   }
  ]
