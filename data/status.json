@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:59:10+00:00",
+ "updated": "2026-12-19T10:31:07+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -22,7 +22,7 @@
   {
    "name": "Mozambique Tenders",
    "ok": true,
-   "n": 1,
+   "n": 0,
    "err": null
   },
   {
@@ -137,7 +137,7 @@
    "name": "UFSA",
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 503: Service Unavailable"
+   "err": "TimeoutError: The read operation timed out"
   },
   {
    "name": "CEDSIF",
@@ -165,9 +165,9 @@
   },
   {
    "name": "Pesquisas Google (47 consultas)",
-   "ok": true,
-   "n": 274,
-   "err": null
+   "ok": false,
+   "n": 286,
+   "err": "3 consulta(s) falharam"
   }
  ]
 }
