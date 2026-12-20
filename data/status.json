@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:06:47+00:00",
+ "updated": "2026-12-20T10:39:05+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -147,9 +147,9 @@
   },
   {
    "name": "FNDS",
-   "ok": true,
-   "n": 4,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Enabel Moçambique",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 286,
+   "n": 275,
    "err": null
   }
  ]
