@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:29:37+00:00",
+ "updated": "2026-12-21T12:44:56+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -135,9 +135,9 @@
   },
   {
    "name": "UFSA",
-   "ok": false,
-   "n": 0,
-   "err": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "n": 56,
+   "err": null
   },
   {
    "name": "CEDSIF",
@@ -147,9 +147,9 @@
   },
   {
    "name": "FNDS",
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "n": 4,
+   "err": null
   },
   {
    "name": "Enabel Moçambique",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 267,
+   "n": 263,
    "err": null
   }
  ]
