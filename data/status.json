@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:12:24+00:00",
+ "updated": "2026-12-24T21:52:34+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -135,9 +135,9 @@
   },
   {
    "name": "UFSA",
-   "ok": true,
-   "n": 44,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "CEDSIF",
@@ -159,14 +159,14 @@
   },
   {
    "name": "Banco Mundial (API)",
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "n": 3,
+   "err": null
   },
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 279,
+   "n": 275,
    "err": null
   }
  ]
