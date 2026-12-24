@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:51:35+00:00",
+ "updated": "2026-12-24T12:12:24+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -57,9 +57,9 @@
   },
   {
    "name": "Portal Fornecedores ENH",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "err": null
+   "err": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   {
    "name": "ANE",
@@ -136,7 +136,7 @@
   {
    "name": "UFSA",
    "ok": true,
-   "n": 60,
+   "n": 44,
    "err": null
   },
   {
@@ -147,9 +147,9 @@
   },
   {
    "name": "FNDS",
-   "ok": true,
-   "n": 4,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Enabel Moçambique",
@@ -159,14 +159,14 @@
   },
   {
    "name": "Banco Mundial (API)",
-   "ok": true,
-   "n": 3,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 278,
+   "n": 279,
    "err": null
   }
  ]
