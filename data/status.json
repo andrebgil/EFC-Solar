@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:59:08+00:00",
+ "updated": "2026-12-25T21:52:09+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -63,9 +63,9 @@
   },
   {
    "name": "ANE",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "err": null
+   "err": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "name": "UNDP Moçambique",
@@ -123,9 +123,9 @@
   },
   {
    "name": "FUNAE",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "err": null
+   "err": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "name": "EDM",
@@ -135,9 +135,9 @@
   },
   {
    "name": "UFSA",
-   "ok": true,
-   "n": 43,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "CEDSIF",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 263,
+   "n": 265,
    "err": null
   }
  ]
