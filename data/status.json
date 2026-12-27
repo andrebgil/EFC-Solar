@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:38:45+00:00",
+ "updated": "2026-12-27T21:17:57+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -39,9 +39,9 @@
   },
   {
    "name": "TendersInfo",
-   "ok": true,
-   "n": 1,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
    "name": "OnlineTenders",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 256,
+   "n": 252,
    "err": null
   }
  ]
