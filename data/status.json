@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:17:57+00:00",
+ "updated": "2026-12-28T13:58:33+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -39,9 +39,9 @@
   },
   {
    "name": "TendersInfo",
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 502: Bad Gateway"
+   "ok": true,
+   "n": 1,
+   "err": null
   },
   {
    "name": "OnlineTenders",
@@ -57,9 +57,9 @@
   },
   {
    "name": "Portal Fornecedores ENH",
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "err": "HTTPError: HTTP Error 500: Internal Server Error"
+   "err": null
   },
   {
    "name": "ANE",
@@ -136,7 +136,7 @@
   {
    "name": "UFSA",
    "ok": true,
-   "n": 45,
+   "n": 42,
    "err": null
   },
   {
@@ -147,9 +147,9 @@
   },
   {
    "name": "FNDS",
-   "ok": true,
-   "n": 4,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Enabel Moçambique",
