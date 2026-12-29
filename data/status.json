@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:58:33+00:00",
+ "updated": "2026-12-29T00:52:38+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -39,9 +39,9 @@
   },
   {
    "name": "TendersInfo",
-   "ok": true,
-   "n": 1,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
    "name": "OnlineTenders",
@@ -87,9 +87,9 @@
   },
   {
    "name": "TotalEnergies MZ LNG",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "err": null
+   "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "name": "Vulcan International",
@@ -99,9 +99,9 @@
   },
   {
    "name": "Kenmare Resources",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "err": null
+   "err": "TimeoutError: The read operation timed out"
   },
   {
    "name": "BAD (AfDB) aquisições",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 252,
+   "n": 261,
    "err": null
   }
  ]
