@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:52:38+00:00",
+ "updated": "2026-12-29T13:22:32+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -39,9 +39,9 @@
   },
   {
    "name": "TendersInfo",
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 502: Bad Gateway"
+   "ok": true,
+   "n": 1,
+   "err": null
   },
   {
    "name": "OnlineTenders",
@@ -87,9 +87,9 @@
   },
   {
    "name": "TotalEnergies MZ LNG",
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "err": null
   },
   {
    "name": "Vulcan International",
@@ -99,9 +99,9 @@
   },
   {
    "name": "Kenmare Resources",
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "err": "TimeoutError: The read operation timed out"
+   "err": null
   },
   {
    "name": "BAD (AfDB) aquisições",
@@ -136,20 +136,20 @@
   {
    "name": "UFSA",
    "ok": true,
-   "n": 42,
+   "n": 39,
    "err": null
   },
   {
    "name": "CEDSIF",
-   "ok": true,
-   "n": 3,
-   "err": null
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   {
    "name": "FNDS",
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "n": 4,
+   "err": null
   },
   {
    "name": "Enabel Moçambique",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 261,
+   "n": 256,
    "err": null
   }
  ]
