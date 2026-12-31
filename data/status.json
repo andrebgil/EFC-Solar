@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:55:11+00:00",
+ "updated": "2026-12-31T22:31:19+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -130,7 +130,7 @@
   {
    "name": "EDM",
    "ok": true,
-   "n": 2,
+   "n": 4,
    "err": null
   },
   {
@@ -147,9 +147,9 @@
   },
   {
    "name": "FNDS",
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "n": 4,
+   "err": null
   },
   {
    "name": "Enabel Moçambique",
@@ -165,9 +165,9 @@
   },
   {
    "name": "Pesquisas Google (47 consultas)",
-   "ok": true,
-   "n": 269,
-   "err": null
+   "ok": false,
+   "n": 239,
+   "err": "6 consulta(s) falharam"
   }
  ]
 }
