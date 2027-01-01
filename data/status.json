@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:31:19+00:00",
+ "updated": "2027-01-01T13:27:48+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -136,7 +136,7 @@
   {
    "name": "UFSA",
    "ok": true,
-   "n": 24,
+   "n": 21,
    "err": null
   },
   {
@@ -165,9 +165,9 @@
   },
   {
    "name": "Pesquisas Google (47 consultas)",
-   "ok": false,
-   "n": 239,
-   "err": "6 consulta(s) falharam"
+   "ok": true,
+   "n": 269,
+   "err": null
   }
  ]
 }
