@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:36:41+00:00",
+ "updated": "2027-01-02T11:59:12+00:00",
  "sources": [
   {
    "name": "Concursos.co.mz",
@@ -21,9 +21,9 @@
   },
   {
    "name": "Mozambique Tenders",
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "err": null
   },
   {
    "name": "MozBids",
@@ -39,9 +39,9 @@
   },
   {
    "name": "TendersInfo",
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "n": 1,
+   "err": null
   },
   {
    "name": "OnlineTenders",
@@ -135,9 +135,9 @@
   },
   {
    "name": "UFSA",
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "n": 21,
+   "err": null
   },
   {
    "name": "CEDSIF",
@@ -166,7 +166,7 @@
   {
    "name": "Pesquisas Google (47 consultas)",
    "ok": true,
-   "n": 271,
+   "n": 246,
    "err": null
   }
  ]
